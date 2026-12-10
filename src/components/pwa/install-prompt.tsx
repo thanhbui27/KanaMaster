@@ -27,7 +27,8 @@ export function InstallPrompt() {
   const [showIosSteps, setShowIosSteps] = useState(false);
 
   useEffect(() => {
-    if (isStandalone() || localStorage.getItem(DISMISSED_KEY)) return;
+    if (isStandalone()) return;
+    try { if (localStorage.getItem(DISMISSED_KEY)) return; } catch { /* Installation remains available without storage. */ }
 
     const ios = isIosDevice();
     const reveal = window.setTimeout(() => {
@@ -42,7 +43,7 @@ export function InstallPrompt() {
     };
 
     const onInstalled = () => {
-      localStorage.setItem(DISMISSED_KEY, "installed");
+      try { localStorage.setItem(DISMISSED_KEY, "installed"); } catch { /* Still hide the prompt. */ }
       setVisible(false);
       setInstallEvent(null);
     };
@@ -58,7 +59,7 @@ export function InstallPrompt() {
   }, []);
 
   const dismiss = () => {
-    localStorage.setItem(DISMISSED_KEY, new Date().toISOString());
+    try { localStorage.setItem(DISMISSED_KEY, new Date().toISOString()); } catch { /* Still dismiss for this visit. */ }
     setVisible(false);
   };
 
@@ -82,26 +83,26 @@ export function InstallPrompt() {
   if (!visible) return null;
 
   return (
-    <aside className="install-prompt" role="dialog" aria-label="Install KanaMaster">
-      <button className="install-close" type="button" onClick={dismiss} aria-label="Dismiss install suggestion">
+    <aside className="install-prompt" role="dialog" aria-label="Cài KanaMaster">
+      <button className="install-close" type="button" onClick={dismiss} aria-label="Đóng gợi ý cài đặt">
         <X size={18} strokeWidth={2.5} />
       </button>
       <div className="install-icon" aria-hidden="true">
         {isIos ? <Share size={23} /> : <Download size={23} />}
       </div>
       <div className="install-copy">
-        <strong>Install KanaMaster</strong>
-        <p>Add KanaMaster to your home screen for quick daily practice.</p>
+        <strong>Cài KanaMaster</strong>
+        <p>Thêm vào màn hình chính để mở bài học nhanh hơn.</p>
         {showIosSteps && (
           <ol className="ios-steps">
-            <li><span>1</span> Tap Share <Share size={15} /></li>
-            <li><span>2</span> Choose “Add to Home Screen”</li>
-            <li><span>3</span> Tap Add</li>
+            <li><span>1</span> Nhấn Chia sẻ <Share size={15} /></li>
+            <li><span>2</span> Chọn “Thêm vào màn hình chính”</li>
+            <li><span>3</span> Nhấn Thêm</li>
           </ol>
         )}
       </div>
       <button className="install-button" type="button" onClick={install}>
-        {showIosSteps ? "Got it" : "Install"}
+        {showIosSteps ? "Đã hiểu" : "Cài đặt"}
       </button>
     </aside>
   );

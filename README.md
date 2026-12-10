@@ -184,8 +184,14 @@ app. Set `PLAYWRIGHT_MODULE` to its module path if it is outside the project;
 
 ```powershell
 node scripts/test-minna-browser.cjs
+node scripts/test-ui-browser.cjs
 ```
 
 The browser suite uses an isolated context, checks quiz and persistence flows,
 verifies existing Kana routes, and saves screenshots under ignored
 `.cache/minna-qa/`. Import instructions are in `src/data/minna-riki/README.md`.
+
+The UI suite checks 22 routes at desktop, tablet, and mobile widths (down to
+320px), keyboard navigation and quiz focus, handwriting controls, and Repeat
+group selection, persistence, and empty sessions. Screenshots are saved to
+`.cache/ui-qa/`. Set `UI_INTERACTIONS_ONLY=1` to rerun just the interaction checks.

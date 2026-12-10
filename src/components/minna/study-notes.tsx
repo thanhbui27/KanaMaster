@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { PageHeading } from "@/components/page-heading";
 import { useEffect, useState } from "react";
 import { ArrowLeft, BookOpen, Search, Volume2 } from "lucide-react";
 import { noteTopics, notesSources, type NoteRow } from "@/data/minna-notes";
@@ -42,7 +43,7 @@ export function StudyNotes() {
   const choose = (id: string) => { setActive(id); setQuery(""); window.history.replaceState(null, "", `#${id}`); if ("speechSynthesis" in window) window.speechSynthesis.cancel(); };
   return <div className="nt-page">
     <Link className="nt-back" href="/minna"><ArrowLeft size={16} /> Trở lại Minna</Link>
-    <header className="nt-hero"><div><span className="mn-kicker">SỔ TAY HỌC TẬP · NHẬT – TRUNG – VIỆT</span><h1>Nhớ quy tắc.<br /><em>Hiểu cả ngoại lệ.</em></h1><p>Tra nhanh cách đọc, so sánh những dạng dễ nhầm và học qua ví dụ. Một chỗ để quay lại mỗi khi bạn cần chắc chắn hơn.</p></div><div className="nt-hero-mark" aria-hidden="true"><span>学習メモ</span><strong>覚える</strong><small>5 CHỦ ĐỀ · CÓ PHIÊN ÂM</small></div></header>
+    <PageHeading eyebrow="SỔ TAY · NHẬT – TRUNG – VIỆT" title="Tra nhanh, nhớ quy tắc." description="Chọn chủ đề để xem cách đọc, ví dụ và những ngoại lệ dễ nhầm. Có kana, romaji và pinyin để đối chiếu." />
     <div className="nt-layout"><nav className="nt-nav" aria-label="Chủ đề lưu ý"><span className="mn-kicker">BẠN MUỐN TRA GÌ?</span>{noteTopics.map((item, i) => <button key={item.id} aria-pressed={active === item.id} onClick={() => choose(item.id)}><span>{String(i + 1).padStart(2, "0")}</span><div><strong>{item.title}</strong><small lang="ja">{item.ja}</small></div></button>)}<p>Nhật: kana + romaji<br />Trung giản thể: pinyin<br />Việt: nghĩa + lưu ý</p></nav>
       <section className="nt-content" aria-label={topic.title}>
         <div className="nt-title"><div><span className="mn-kicker" lang="ja">{topic.ja}</span><h2>{topic.title}</h2><p>{topic.description}</p></div><BookOpen size={28} /></div>

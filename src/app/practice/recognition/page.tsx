@@ -3,5 +3,5 @@ import type { KanaScript } from "@/data/kana";
 
 export default async function RecognitionPage({ searchParams }: { searchParams: Promise<{ script?: string }> }) {
   const { script } = await searchParams;
-  return <QuickPractice mode="recognition" initialScript={(script === "katakana" ? "katakana" : "hiragana") as KanaScript} />;
+  return <QuickPractice key={script} mode="recognition" initialScript={(script === "katakana" ? "katakana" : "hiragana") as KanaScript} />;
 }

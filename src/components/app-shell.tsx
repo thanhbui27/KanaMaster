@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import { RepeatReminders } from "@/components/repeat/repeat-reminders";
 import { ArrowUpRight, BookOpen, CalendarDays, ChartNoAxesColumnIncreasing, ChevronRight, Dumbbell, House, Library, Menu, NotebookPen, PencilLine, RotateCcw, X } from "lucide-react";
 
@@ -10,6 +10,7 @@ const destinations = [
   { href: "/", label: "Tổng quan", icon: House, group: "Không gian học" },
   { href: "/learn", label: "Bảng chữ cái", icon: BookOpen, group: "Không gian học" },
   { href: "/minna", label: "Minna no Nihongo", icon: Library, group: "Không gian học" },
+  { href: "/minna/n5", label: "Tổng hợp N5", icon: BookOpen, group: "Không gian học" },
   { href: "/kanji", label: "Học Kanji", icon: BookOpen, group: "Không gian học" },
   { href: "/minna/notes", label: "Sổ tay ngôn ngữ", icon: NotebookPen, group: "Không gian học" },
   { href: "/repeat", label: "Repeat · Lịch học", icon: CalendarDays, group: "Luyện tập & ghi nhớ" },
@@ -27,6 +28,32 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const active = activeDestination(pathname);
   const current = destinations.find(d => d.href === active)!;
   const [menu, setMenu] = useState(false);
+  const menuRef = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    const dialog = menuRef.current;
+    if (!menu || !dialog) return;
+    dialog.showModal();
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const desktop = window.matchMedia("(min-width: 901px)");
+    const closeOnDesktop = () => { if (desktop.matches) setMenu(false); };
+    desktop.addEventListener("change", closeOnDesktop);
+    return () => {
+      dialog.close();
+      document.body.style.overflow = previousOverflow;
+      desktop.removeEventListener("change", closeOnDesktop);
+    };
+  }, [menu]);
+  const keepMenuFocus = (event: KeyboardEvent<HTMLDialogElement>) => {
+    if (event.key !== "Tab") return;
+    const controls = event.currentTarget.querySelectorAll<HTMLElement>("a[href], button:not(:disabled)");
+    const first = controls[0], last = controls[controls.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault(); last?.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault(); first?.focus();
+    }
+  };
   const groups = [...new Set(destinations.map(d => d.group))];
   const navigation = <>{groups.map(group => <div className="ui-nav-group" key={group}><p>{group}</p>{destinations.filter(d => d.group === group).map(({ href, label, icon: Icon }) => <Link key={href} href={href} className={active === href ? "is-active" : ""} aria-current={active === href ? "page" : undefined} onClick={() => setMenu(false)}><Icon size={19} /><span>{label}</span>{href === "/repeat" && <span className="ui-nav-tag">Lịch</span>}</Link>)}</div>)}</>;
   return <div className="ui-shell">
@@ -36,10 +63,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <div id="app-content" tabIndex={-1} className="ui-content">{children}</div>
       <footer className="ui-footer"><span>KanaMaster</span><span>Mỗi ngày một chút, mỗi lần tiến bộ.</span></footer>
     </div>
-    {menu && <nav id="mobile-more" className="ui-mobile-menu" aria-label="Tất cả tính năng"><div className="ui-menu-heading"><strong>Khám phá KanaMaster</strong><button onClick={() => setMenu(false)} aria-label="Đóng menu"><X size={20} /></button></div>{navigation}</nav>}
+    <dialog ref={menuRef} id="mobile-more" className="ui-mobile-menu" aria-labelledby="mobile-menu-title" onKeyDown={keepMenuFocus} onCancel={() => setMenu(false)} onClick={event => { if (event.target === event.currentTarget) setMenu(false); }}><div className="ui-menu-heading"><strong id="mobile-menu-title">Khám phá KanaMaster</strong><button onClick={() => setMenu(false)} aria-label="Đóng menu" autoFocus><X size={20} /></button></div><nav aria-label="Tất cả tính năng">{navigation}</nav></dialog>
     <nav className="ui-bottom-nav" aria-label="Điều hướng nhanh">{[
       { href: "/", label: "Trang chủ", icon: House }, { href: "/learn", label: "Học", icon: BookOpen },
       { href: "/practice", label: "Luyện tập", icon: Dumbbell }, { href: "/repeat", label: "Repeat", icon: CalendarDays },
-    ].map(({ href, label, icon: Icon }) => <Link key={href} href={href} aria-current={active === href ? "page" : undefined} onClick={() => setMenu(false)}><Icon size={21} /><span>{label}</span></Link>)}<button aria-expanded={menu} aria-controls="mobile-more" onClick={() => setMenu(!menu)}><Menu size={21} /><span>Thêm</span></button></nav>
+    ].map(({ href, label, icon: Icon }) => <Link key={href} href={href} aria-current={active === href ? "page" : undefined} onClick={() => setMenu(false)}><Icon size={21} /><span>{label}</span></Link>)}<button className={!["/", "/learn", "/practice", "/repeat"].includes(active) ? "is-active" : ""} aria-haspopup="dialog" aria-expanded={menu} aria-controls="mobile-more" onClick={() => setMenu(!menu)}><Menu size={21} /><span>Thêm</span></button></nav>
   </div>;
 }

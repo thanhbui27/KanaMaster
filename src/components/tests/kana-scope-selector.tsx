@@ -53,10 +53,10 @@ export function KanaScopeSelector({ script, settings, onChange, allowedCategorie
   return (
     <div className="kana-scope-selector">
       <div className="scope-heading">
-        <div><strong>Kana scope</strong><span>Select one or more categories and rows.</span></div>
+        <div><strong>Phạm vi luyện tập</strong><span>Chọn các nhóm chữ và hàng âm muốn luyện.</span></div>
         <div className="scope-actions">
-          <button type="button" onClick={() => selectCategories(categories)}>Select all</button>
-          <button type="button" onClick={() => onChange({ ...settings, categories: [], rows: [] })}>Clear</button>
+          <button type="button" onClick={() => selectCategories(categories)}>Chọn tất cả</button>
+          <button type="button" onClick={() => onChange({ ...settings, categories: [], rows: [] })}>Bỏ chọn</button>
         </div>
       </div>
       <div className="scope-category-buttons">

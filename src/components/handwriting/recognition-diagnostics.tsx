@@ -57,13 +57,13 @@ export function RecognitionDiagnostics() {
   return (
     <main className="diagnostics-page">
       <p>INTERNAL HANDWRITING REGRESSION</p>
-      <h1>{running ? "Running…" : `${passed} / ${results.length} passed`}</h1>
+      <h1 role="status">{running ? "Running…" : `${passed} / ${results.length} passed`}</h1>
       <div className="diagnostics-grid">
         {results.map((result) => (
           <article className={result.passed ? "passed" : "failed"} key={result.name}>
             <span>{result.name}</span>
             <strong>{result.detected ?? "?"}</strong>
-            <small>expected {result.expected ?? "uncertain"} · {Math.round(result.confidence * 100)}%</small>
+            <small>{result.passed ? "✓ Passed" : "✕ Failed"} · expected {result.expected ?? "uncertain"} · {Math.round(result.confidence * 100)}%</small>
           </article>
         ))}
       </div>

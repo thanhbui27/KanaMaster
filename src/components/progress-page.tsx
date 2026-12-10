@@ -1,4 +1,5 @@
 "use client";
+import { AlphabetSwitch } from "@/components/alphabet-switch";
 import { PageHeading } from "@/components/page-heading";
 
 import Link from "next/link";
@@ -23,12 +24,9 @@ export function ProgressPage({ initialScript = "hiragana" }: { initialScript?: K
 
   return (
     <main className="standard-page">
-      <PageHeading eyebrow="TIẾN ĐỘ HỌC TẬP" title="Mỗi bước nhỏ đều được ghi lại." description="Xem số chữ đã học, độ chính xác và các chữ cần luyện thêm theo từng bảng chữ." />
+      <PageHeading eyebrow="TIẾN ĐỘ HỌC TẬP" title="Tiến độ học tập" description="Xem số chữ đã học, độ chính xác và các chữ cần luyện thêm theo từng bảng chữ." />
       <nav className="ui-feature-links" aria-label="Các loại tiến độ"><Link href="/progress" aria-current="page">Tiến độ Kana</Link><Link href="/minna">Tiến độ từng bài Minna</Link><Link href="/repeat">Buổi học Repeat</Link></nav>
-      <div className="track-switch" role="group" aria-label="Progress alphabet">
-        <button className={script === "hiragana" ? "active" : ""} onClick={() => setScript("hiragana")} type="button">ひ Hiragana</button>
-        <button className={script === "katakana" ? "active" : ""} onClick={() => setScript("katakana")} type="button">カ Katakana</button>
-      </div>
+      <AlphabetSwitch value={script} onChange={setScript} />
       <section className="progress-summary-grid">
         <article><span>Đã học</span><strong>{learned} / {catalogue.length}</strong></article>
         <article><span>Độ chính xác</span><strong>{getTrackAccuracy(track)}%</strong></article>
@@ -37,7 +35,7 @@ export function ProgressPage({ initialScript = "hiragana" }: { initialScript?: K
         <article><span>Đúng / Sai</span><strong>{track.correctAnswers} / {track.wrongAnswers}</strong></article>
         <article><span>Chuỗi ngày học</span><strong>{track.currentStreak}</strong></article>
       </section>
-      <div className="weak-summary"><span>Chữ cần luyện thêm</span><strong>{weakIds.size ? catalogue.filter((kana) => weakIds.has(kana.id)).map((kana) => kana.character).join(" · ") : "Hoàn thành bài kiểm tra để xem"}</strong></div>
+      <div className="weak-summary"><span>Chữ cần luyện thêm</span><strong>{weakIds.size ? catalogue.filter((kana) => weakIds.has(kana.id)).map((kana) => kana.character).join(" · ") : "Chưa có dữ liệu luyện tập"}</strong><Link className="ui-button" href={`/test/${script}/character`}>Luyện {script === "hiragana" ? "Hiragana" : "Katakana"}</Link></div>
       <section className="progress-kana-sections">
         {getKanaRows(script).map((row, rowIndex, rows) => {
           const previous = rows[rowIndex - 1];
@@ -51,7 +49,7 @@ export function ProgressPage({ initialScript = "hiragana" }: { initialScript?: K
                   const attempts = item ? item.correct + item.wrong : 0;
                   const accuracy = attempts ? Math.round((item.correct / attempts) * 100) : 0;
                   const href = typeof kana.strokeCount === "number" ? `/practice/handwriting?kana=${encodeURIComponent(kana.character)}` : `/test/${script}/character`;
-                  return <Link className={weakIds.has(kana.id) ? "weak" : ""} href={href} key={kana.id}><strong>{kana.character}</strong><span>{kana.romaji.toUpperCase()}</span><i>{attempts ? `${item.correct}✓ ${item.wrong}✕ · ${accuracy}%` : "CHƯA HỌC"}</i></Link>;
+                  return <Link className={weakIds.has(kana.id) ? "weak" : ""} href={href} key={kana.id}><strong lang="ja">{kana.character}</strong><span>{kana.romaji.toUpperCase()}</span><i>{attempts ? `${item.correct}✓ ${item.wrong}✕ · ${accuracy}%` : "CHƯA HỌC"}</i></Link>;
                 })}
               </div>
             </Fragment>

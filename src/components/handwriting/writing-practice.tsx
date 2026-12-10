@@ -17,7 +17,8 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { AlphabetSwitch } from "@/components/alphabet-switch";
 import { HandwritingCanvas } from "@/components/handwriting/handwriting-canvas";
 import { KanaScopeSelector } from "@/components/tests/kana-scope-selector";
 import { filterKanaByScope, getKanaEntriesInText } from "@/data/kana";
@@ -68,8 +69,16 @@ export function WritingPractice({ initialKana }: { initialKana?: string }) {
   const [sessionMode, setSessionMode] = useState<"practice" | "test">("practice");
   const [promptMode, setPromptMode] = useState<"romaji" | "audio">("romaji");
   const [checking, setChecking] = useState(false);
+  const resultRef = useRef<HTMLElement>(null);
   const [result, setResult] = useState<ResultState | null>(null);
   const [showStrokeOrder, setShowStrokeOrder] = useState(false);
+
+  useEffect(() => {
+    if (result && window.matchMedia("(max-width: 1100px)").matches) {
+      resultRef.current?.focus({ preventScroll: true });
+      resultRef.current?.scrollIntoView({ behavior: "instant", block: "start" });
+    }
+  }, [result]);
   const [writingProgress, setWritingProgress] = useState<WritingKanaProgress>(emptyWritingProgress);
   const [testPhase, setTestPhase] = useState<"setup" | "running" | "finished">("setup");
   const [testSettings, setTestSettings] = useState<TestSettings>(DEFAULT_TEST_SETTINGS);
@@ -345,63 +354,60 @@ export function WritingPractice({ initialKana }: { initialKana?: string }) {
       </header>
 
       <div className={`writing-layout ${sessionMode === "test" && testPhase !== "running" ? "setup-only" : ""}`}>
-        <section className="writing-stage" aria-labelledby="writing-title">
+        <section className="writing-stage" aria-label="Luyện viết Kana">
           <div className="mode-controls">
-            <div className="segmented-control script-control" aria-label="Kana alphabet">
-              <button className={scriptMode === "hiragana" ? "active" : ""} type="button" onClick={() => changeScriptMode("hiragana")}>ひ Hiragana</button>
-              <button className={scriptMode === "katakana" ? "active" : ""} type="button" onClick={() => changeScriptMode("katakana")}>カ Katakana</button>
+            <AlphabetSwitch value={scriptMode} onChange={changeScriptMode} compact />
+            <div className="segmented-control" aria-label="Chế độ luyện viết">
+              <button aria-pressed={sessionMode === "practice"} className={sessionMode === "practice" ? "active" : ""} type="button" onClick={() => changeSessionMode("practice")}>Luyện tập</button>
+              <button aria-pressed={sessionMode === "test"} className={sessionMode === "test" ? "active" : ""} type="button" onClick={() => changeSessionMode("test")}>Kiểm tra</button>
             </div>
-            <div className="segmented-control" aria-label="Session mode">
-              <button className={sessionMode === "practice" ? "active" : ""} type="button" onClick={() => changeSessionMode("practice")}>Luyện tập</button>
-              <button className={sessionMode === "test" ? "active" : ""} type="button" onClick={() => changeSessionMode("test")}>Kiểm tra</button>
-            </div>
-            <div className="segmented-control prompt-control" aria-label="Prompt type">
-              <button className={promptMode === "romaji" ? "active" : ""} type="button" onClick={() => setPromptMode("romaji")}>Text</button>
-              <button className={promptMode === "audio" ? "active" : ""} type="button" onClick={() => { setPromptMode("audio"); window.setTimeout(speak, 0); }}><Volume2 size={15} /> Audio</button>
+            <div className="segmented-control prompt-control" aria-label="Kiểu gợi ý">
+              <button aria-pressed={promptMode === "romaji"} className={promptMode === "romaji" ? "active" : ""} type="button" onClick={() => setPromptMode("romaji")}>Chữ</button>
+              <button aria-pressed={promptMode === "audio"} className={promptMode === "audio" ? "active" : ""} type="button" onClick={() => { setPromptMode("audio"); window.setTimeout(speak, 0); }}><Volume2 size={15} /> Nghe</button>
             </div>
           </div>
 
           {sessionMode === "test" && testPhase === "setup" ? (
             <div className="handwriting-test-setup">
-              <span className="panel-kicker">HANDWRITING TEST SETUP</span>
+              <span className="panel-kicker">KIỂM TRA LUYỆN VIẾT</span>
               <h1>Thiết lập bài kiểm tra viết.</h1>
-              <p>Questions are filtered by your Kana rows first, then shuffled without repeats.</p>
+              <p>Các câu hỏi theo nhóm chữ đã chọn, được trộn và không lặp lại.</p>
               <div className="settings-grid">
-                <label><span>Mode</span><select value={testSettings.handwritingMode} onChange={(event) => setTestSettings({ ...testSettings, handwritingMode: event.target.value as TestSettings["handwritingMode"] })}><option value="character">Chữ đơn</option><option value="word">Word · one Kana at a time</option></select></label>
-                <label><span>{testSettings.handwritingMode === "word" ? "Words" : "Questions"}</span><select value={testSettings.questionCount} onChange={(event) => setTestSettings({ ...testSettings, questionCount: event.target.value === "unlimited" ? "unlimited" : Number(event.target.value) as 10 | 20 | 50 })}><option value="10">10</option><option value="20">20</option><option value="50">50</option><option value="unlimited">Không giới hạn</option></select></label>
+                <label><span>Chế độ</span><select value={testSettings.handwritingMode} onChange={(event) => setTestSettings({ ...testSettings, handwritingMode: event.target.value as TestSettings["handwritingMode"] })}><option value="character">Chữ đơn</option><option value="word">Từ · viết từng chữ Kana</option></select></label>
+                <label><span>{testSettings.handwritingMode === "word" ? "Số từ" : "Số câu"}</span><select value={testSettings.questionCount} onChange={(event) => setTestSettings({ ...testSettings, questionCount: event.target.value === "unlimited" ? "unlimited" : Number(event.target.value) as 10 | 20 | 50 })}><option value="10">10</option><option value="20">20</option><option value="50">50</option><option value="unlimited">Không giới hạn</option></select></label>
                 <label><span>Đếm thời gian</span><select value={testSettings.timerEnabled ? "on" : "off"} onChange={(event) => setTestSettings({ ...testSettings, timerEnabled: event.target.value === "on" })}><option value="on">Bật</option><option value="off">Tắt</option></select></label>
-                <label><span>Seconds / {testSettings.handwritingMode === "word" ? "word" : "question"}</span><input type="number" min="5" max="300" disabled={!testSettings.timerEnabled} value={testSettings.secondsPerQuestion} onChange={(event) => setTestSettings({ ...testSettings, secondsPerQuestion: Number(event.target.value) })} /></label>
+                <label><span>Giây / {testSettings.handwritingMode === "word" ? "từ" : "câu"}</span><input type="number" min="5" max="300" disabled={!testSettings.timerEnabled} value={testSettings.secondsPerQuestion} onChange={(event) => setTestSettings({ ...testSettings, secondsPerQuestion: Number(event.target.value) })} /></label>
                 {testSettings.handwritingMode === "word" && <label><span>Độ khó</span><select value={testSettings.difficulty} onChange={(event) => setTestSettings({ ...testSettings, difficulty: event.target.value as TestSettings["difficulty"] })}><option value="all">Tất cả</option><option value="easy">Dễ</option><option value="medium">Vừa</option><option value="hard">Khó</option></select></label>}
               </div>
               <KanaScopeSelector script={scriptMode} settings={testSettings} allowedCategories={["basic"]} onChange={(next) => { setTestSettings(next); setTestValidation(""); }} />
-              <p className="handwriting-scope-note">Stroke recognition currently supports Basic Kana rows; Hiragana and Katakana remain separate.</p>
+              <p className="handwriting-scope-note">Nhận diện nét viết hỗ trợ nhóm Kana cơ bản, tách riêng Hiragana và Katakana.</p>
               {handwritingAvailableCount > 0 && <p className="scope-availability">{handwritingAvailableCount} matching {testSettings.handwritingMode === "word" ? "words" : "characters"} available{testSettings.questionCount !== "unlimited" && testSettings.questionCount > handwritingAvailableCount ? ` · this test will use all ${handwritingAvailableCount}` : ""}.</p>}
-              {testSettings.categories.length > 0 && testSettings.rows.length > 0 && handwritingAvailableCount === 0 && <p className="form-error" role="alert">No handwriting questions match this scope. Select more Basic Kana rows.</p>}
+              {testSettings.categories.length > 0 && testSettings.rows.length > 0 && handwritingAvailableCount === 0 && <p className="form-error" role="alert">Không có câu phù hợp. Hãy chọn thêm hàng Kana cơ bản.</p>}
               {testValidation && <p className="form-error" role="alert">{testValidation}</p>}
-              <button className="check-writing-button" type="button" disabled={handwritingAvailableCount === 0} onClick={startHandwritingTest}>Start random test <ArrowRight size={19} /></button>
+              <button className="check-writing-button" type="button" disabled={handwritingAvailableCount === 0} onClick={startHandwritingTest}>Bắt đầu kiểm tra <ArrowRight size={19} /></button>
             </div>
           ) : sessionMode === "test" && testPhase === "finished" ? (
             <div className="handwriting-test-finished">
               <span className="panel-kicker">TEST · HOÀN THÀNH</span>
               <strong>{testAnswered ? Math.round((testCorrect / testAnswered) * 100) : 0}%</strong>
               <h1>{testCorrect} of {testAnswered} {testSettings.handwritingMode === "word" ? "Kana" : "questions"} đúng</h1>
-              <p>The next test will create a fresh shuffled queue from the same selected scope.</p>
+              <p>Lượt tiếp theo sẽ trộn lại các câu theo phạm vi đã chọn.</p>
               <div>
                 <button type="button" onClick={startHandwritingTest}><RotateCcw size={17} /> Bài kiểm tra mới</button>
-                <button type="button" onClick={() => setTestPhase("setup")}>Change setup</button>
+                <button type="button" onClick={() => setTestPhase("setup")}>Đổi thiết lập</button>
               </div>
             </div>
           ) : (
           <>
 
           <div className="writing-prompt">
-            <p>{activeTestQuestion?.word ? `Write Kana ${activeTestQuestion.word.position} of ${activeTestQuestion.word.length} in` : promptMode === "audio" ? "Listen, then write the kana" : "Write the Japanese character for"}</p>
+            <p>{activeTestQuestion?.word ? `Write Kana ${activeTestQuestion.word.position} of ${activeTestQuestion.word.length} in` : promptMode === "audio" ? "Nghe rồi viết chữ Kana" : "Viết chữ Kana có cách đọc"}</p>
             {promptMode === "romaji" ? (
               <h1 id="writing-title">{activeTestQuestion?.word ? activeTestQuestion.word.romaji.toUpperCase() : currentKana.romaji.toUpperCase()}</h1>
             ) : (
-              <button className="audio-prompt" type="button" onClick={speak} aria-label="Play pronunciation"><Volume2 size={28} /><span>Play sound</span></button>
+              <button className="audio-prompt" type="button" onClick={speak} aria-label="Nghe phát âm"><Volume2 size={28} /><span>Nghe cách đọc</span></button>
             )}
-            <span className="prompt-note">{activeTestQuestion?.word ? `${activeTestQuestion.word.text} · write one character per canvas` : sessionMode === "test" ? "No hints in test mode" : "Draw one character in the box"}{sessionMode === "test" && testSettings.timerEnabled ? ` · ${testRemaining}s` : ""}</span>
+            <span className="prompt-note">{activeTestQuestion?.word ? `${activeTestQuestion.word.text} · write one character per canvas` : sessionMode === "test" ? "Không có gợi ý khi kiểm tra" : "Viết một chữ trong ô bên dưới"}{sessionMode === "test" && testSettings.timerEnabled ? ` · ${testRemaining}s` : ""}</span>
           </div>
 
           <HandwritingCanvas
@@ -414,88 +420,88 @@ export function WritingPractice({ initialKana }: { initialKana?: string }) {
 
           {sessionMode === "practice" && !result && (
             <div className="guide-toggles">
-              <button className={gridVisible ? "active" : ""} type="button" onClick={() => setGridVisible((value) => !value)}><Grid2X2 size={16} /> Guide grid</button>
-              <button className={guideVisible ? "active" : ""} type="button" onClick={() => setGuideVisible((value) => !value)}><Eye size={16} /> Faint guide</button>
+              <button aria-pressed={gridVisible} className={gridVisible ? "active" : ""} type="button" onClick={() => setGridVisible((value) => !value)}><Grid2X2 size={16} /> Lưới căn nét</button>
+              <button aria-pressed={guideVisible} className={guideVisible ? "active" : ""} type="button" onClick={() => setGuideVisible((value) => !value)}><Eye size={16} /> Chữ mẫu mờ</button>
             </div>
           )}
 
           {!result && (
             <div className="canvas-actions">
-              <button type="button" onClick={undo} disabled={strokes.length === 0} aria-label="Undo last stroke"><Undo2 size={20} /><span>Undo</span></button>
-              <button type="button" onClick={redo} disabled={redoStack.length === 0} aria-label="Redo stroke"><Redo2 size={20} /><span>Redo</span></button>
-              <button type="button" onClick={clear} disabled={strokes.length === 0} aria-label="Clear canvas"><Eraser size={20} /><span>Clear</span></button>
+              <button type="button" onClick={undo} disabled={strokes.length === 0} aria-label="Hoàn tác nét vừa viết"><Undo2 size={20} /><span>Hoàn tác</span></button>
+              <button type="button" onClick={redo} disabled={redoStack.length === 0} aria-label="Khôi phục nét viết"><Redo2 size={20} /><span>Khôi phục</span></button>
+              <button type="button" onClick={clear} disabled={strokes.length === 0} aria-label="Xóa nét viết"><Eraser size={20} /><span>Xóa</span></button>
             </div>
           )}
 
           {!result && (
             <button className="check-writing-button" type="button" onClick={checkAnswer} disabled={strokes.length === 0 || checking}>
-              {checking ? <><LoaderCircle className="spinner" size={20} /> Recognizing…</> : <>Kiểm tra <ArrowRight size={19} /></>}
+              {checking ? <><LoaderCircle className="spinner" size={20} /> Đang nhận diện…</> : <>Kiểm tra nét viết <ArrowRight size={19} /></>}
             </button>
           )}
           </>
           )}
         </section>
 
-        {(sessionMode !== "test" || testPhase === "running") && <aside className={`writing-side-panel ${result ? "has-result" : ""}`}>
+        {(sessionMode !== "test" || testPhase === "running") && <aside ref={resultRef} tabIndex={-1} aria-label="Kết quả và tiến độ luyện viết" className={`writing-side-panel ${result ? "has-result" : ""}`}>
           {result ? (
             <div className={`writing-result ${result.status}`} role="status">
-              <button className="writing-result-close" type="button" onClick={tryAgain} aria-label="Close result"><X size={19} /></button>
+              <button className="writing-result-close" type="button" onClick={tryAgain} aria-label="Đóng kết quả"><X size={19} /></button>
               <div className="result-heading">
                 <span className="result-icon">
                   {result.status === "correct" ? <Check /> : result.status === "incorrect" ? <X /> : <CircleHelp />}
                 </span>
                 <div>
-                  <p>{result.status === "correct" ? "Chính xác!" : result.status === "incorrect" ? "Chưa chính xác" : "Low confidence"}</p>
+                  <p>{result.status === "correct" ? "Chính xác!" : result.status === "incorrect" ? "Chưa chính xác" : "Chưa nhận diện rõ"}</p>
                   <h2>{result.status === "uncertain" ? "Chưa nhận diện rõ nét viết này." : result.status === "correct" ? "Bạn đã nhớ đúng." : "Xem lại gợi ý và thử viết lại."}</h2>
                 </div>
               </div>
 
               <div className="detected-grid">
-                <div><span>You wrote</span><strong>{result.status === "uncertain" ? "?" : result.recognition.detectedCharacter ?? "?"}</strong><small>{Math.round(result.recognition.confidence * 100)}% confidence</small></div>
-                <div><span>Expected</span><strong>{currentKana.character}</strong><small>{currentKana.romaji.toUpperCase()}</small></div>
+                <div><span>Bạn đã viết</span><strong>{result.status === "uncertain" ? "?" : result.recognition.detectedCharacter ?? "?"}</strong><small>{Math.round(result.recognition.confidence * 100)}% độ tin cậy</small></div>
+                <div><span>Chữ cần viết</span><strong>{currentKana.character}</strong><small>{currentKana.romaji.toUpperCase()}</small></div>
               </div>
 
               {result.status !== "uncertain" && (
                 <div className="writing-score-card">
-                  <div><span>Writing score</span><strong>{result.writingScore}<small>/100</small></strong></div>
+                  <div><span>Điểm luyện viết</span><strong>{result.writingScore}<small>/100</small></strong></div>
                   <ul>
-                    <li><span>Recognition</span><b className={result.status === "correct" ? "pass" : "fail"}>{result.status === "correct" ? "✓" : "×"}</b></li>
-                    <li><span>Shape</span><b>{result.shapeScore}%</b></li>
-                    <li><span>Stroke count</span><b className={result.strokeScore >= 75 ? "pass" : "warn"}>{strokes.length} / {currentKana.strokeCount}</b></li>
+                    <li><span>Nhận diện</span><b className={result.status === "correct" ? "pass" : "fail"}>{result.status === "correct" ? "✓" : "×"}</b></li>
+                    <li><span>Hình dạng</span><b>{result.shapeScore}%</b></li>
+                    <li><span>Số nét</span><b className={result.strokeScore >= 75 ? "pass" : "warn"}>{strokes.length} / {currentKana.strokeCount}</b></li>
                   </ul>
                   <p>{strokeFeedback}</p>
                 </div>
               )}
 
               {result.status !== "uncertain" && result.recognition.alternatives.length > 1 && (
-                <p className="alternatives">Other possibilities: {result.recognition.alternatives.slice(1).map((item) => `${item.character} ${Math.round(item.confidence * 100)}%`).join(" · ")}</p>
+                <p className="alternatives">Các khả năng khác: {result.recognition.alternatives.slice(1).map((item) => `${item.character} ${Math.round(item.confidence * 100)}%`).join(" · ")}</p>
               )}
 
               {showStrokeOrder && (
                 <div className="stroke-order-panel">
-                  <span>STANDARD FORM · {currentKana.strokeCount} STROKES</span>
+                  <span>CHỮ MẪU · {currentKana.strokeCount} NÉT</span>
                   <strong>{currentKana.character}</strong>
-                  <p>Start at the top and move left-to-right before the lower curved strokes.</p>
+                  <p>Đối chiếu hình dạng chữ và số nét với mẫu.</p>
                 </div>
               )}
 
               <div className="result-actions">
                 <button type="button" onClick={tryAgain}><RotateCcw size={17} /> Thử lại</button>
-                <button type="button" onClick={() => setShowStrokeOrder((value) => !value)}><Grid2X2 size={17} /> Stroke order</button>
+                <button type="button" onClick={() => setShowStrokeOrder((value) => !value)}><Grid2X2 size={17} /> Chữ mẫu</button>
                 {result.status !== "uncertain" && <button className="next-button" type="button" onClick={() => nextCharacter()}>Tiếp theo <ArrowRight size={17} /></button>}
               </div>
             </div>
           ) : (
             <div className="writing-progress-panel">
-              <span className="panel-kicker">WRITING MASTERY</span>
+              <span className="panel-kicker">TIẾN ĐỘ LUYỆN VIẾT</span>
               <div className="mastery-character"><strong>{currentKana.character}</strong><span>{currentKana.romaji.toUpperCase()}</span></div>
               <div className="mastery-meter"><i style={{ width: `${Math.round(writingProgress.writingAccuracy * 100)}%` }} /></div>
               <div className="mastery-stats">
-                <div><strong>{Math.round(writingProgress.writingAccuracy * 100)}%</strong><span>accuracy</span></div>
-                <div><strong>{writingProgress.writingAttempts}</strong><span>attempts</span></div>
-                <div><strong>{writingProgress.writingCorrect}</strong><span>correct</span></div>
+                <div><strong>{Math.round(writingProgress.writingAccuracy * 100)}%</strong><span>chính xác</span></div>
+                <div><strong>{writingProgress.writingAttempts}</strong><span>lượt viết</span></div>
+                <div><strong>{writingProgress.writingCorrect}</strong><span>viết đúng</span></div>
               </div>
-              <p>Writing progress is tracked separately from recognition. Weak characters return more often in review.</p>
+              <p>Tiến độ luyện viết được lưu riêng. Những chữ dễ nhầm sẽ xuất hiện thường xuyên hơn khi ôn.</p>
             </div>
           )}
         </aside>}

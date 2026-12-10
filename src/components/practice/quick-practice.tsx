@@ -1,4 +1,5 @@
 "use client";
+import { AlphabetSwitch } from "@/components/alphabet-switch";
 
 import { ArrowLeft, ArrowRight, Check, RotateCcw, Timer, X } from "lucide-react";
 import Link from "next/link";
@@ -10,8 +11,8 @@ type QuickPracticeProps = { mode: "recognition" | "typing" | "speed"; initialScr
 
 const titles = {
   recognition: "Nhận diện",
-  typing: "Typing recall",
-  speed: "Speed round",
+  typing: "Gõ cách đọc",
+  speed: "Thử thách 30 giây",
 };
 
 function hashSeed(value: string) {
@@ -70,6 +71,10 @@ export function QuickPractice({ mode, initialScript = "hiragana" }: QuickPractic
   const [seconds, setSeconds] = useState(30);
   const [running, setRunning] = useState(false);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const advanceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const answerRef = useRef<HTMLInputElement>(null);
+  const choiceRef = useRef<HTMLButtonElement>(null);
+  const nextRef = useRef<HTMLButtonElement>(null);
   const current = catalogue[index % catalogue.length];
   const answered = selected !== null;
   const isCorrect = selected === current.romaji;
@@ -78,7 +83,15 @@ export function QuickPractice({ mode, initialScript = "hiragana" }: QuickPractic
 
   useEffect(() => () => {
     if (timerRef.current) clearInterval(timerRef.current);
+    if (advanceRef.current) clearTimeout(advanceRef.current);
   }, []);
+
+  useEffect(() => {
+    if (mode === "speed") return;
+    if (answered) nextRef.current?.focus();
+    else if (mode === "typing") answerRef.current?.focus();
+    else choiceRef.current?.focus();
+  }, [answered, mode]);
 
   const next = () => {
     setIndex((value) => (value + 1) % catalogue.length);
@@ -95,7 +108,7 @@ export function QuickPractice({ mode, initialScript = "hiragana" }: QuickPractic
     else setWrong((value) => value + 1);
     recordQuestionResult(script, [current.id], correct);
 
-    if (mode === "speed") window.setTimeout(next, 180);
+    if (mode === "speed") advanceRef.current = setTimeout(next, 180);
   };
 
   const submitTyping = (event: FormEvent) => {
@@ -127,6 +140,7 @@ export function QuickPractice({ mode, initialScript = "hiragana" }: QuickPractic
   const finishedSpeedRound = mode === "speed" && !running && seconds === 0;
   const canAnswer = mode !== "speed" || running;
   const changeScript = (nextScript: KanaScript) => {
+    if (advanceRef.current) clearTimeout(advanceRef.current);
     if (timerRef.current) clearInterval(timerRef.current);
     setScript(nextScript);
     setIndex(0);
@@ -147,10 +161,7 @@ export function QuickPractice({ mode, initialScript = "hiragana" }: QuickPractic
         {mode === "speed" ? <span className="timer-chip"><Timer size={14} /> {seconds}s</span> : <span>{score} đúng</span>}
       </header>
 
-      <div className="track-switch compact" role="group" aria-label="Practice alphabet">
-        <button className={script === "hiragana" ? "active" : ""} type="button" onClick={() => changeScript("hiragana")}>ひ Hiragana</button>
-        <button className={script === "katakana" ? "active" : ""} type="button" onClick={() => changeScript("katakana")}>カ Katakana</button>
-      </div>
+      <AlphabetSwitch value={script} onChange={changeScript} compact />
 
       <section className="quick-quiz-card">
         {mode === "speed" && !running && !finishedSpeedRound ? (
@@ -171,20 +182,20 @@ export function QuickPractice({ mode, initialScript = "hiragana" }: QuickPractic
           <>
             <div className="quiz-prompt">
               <span>{mode === "typing" ? "NHẬP CÁCH ĐỌC" : "CHỌN CÁCH ĐỌC"}</span>
-              <h1>{current.character}</h1>
+              <h1 lang="ja">{current.character}</h1>
               <p>Chữ này đọc như thế nào?</p>
             </div>
 
             {mode === "typing" ? (
               <form className="typing-form" onSubmit={submitTyping}>
-                <input value={input} onChange={(event) => setInput(event.target.value)} placeholder="Nhập Romaji…" autoCapitalize="none" autoCorrect="off" disabled={answered} aria-label="Cách đọc Kana" />
+                <input ref={answerRef} value={input} onChange={(event) => setInput(event.target.value)} placeholder="Nhập Romaji…" autoCapitalize="none" autoCorrect="off" disabled={answered} aria-label="Cách đọc Kana" />
                 {!answered && <button type="submit" disabled={!input.trim()}>Kiểm tra</button>}
               </form>
             ) : (
               <div className="answer-grid">
                 {choices.map((choice) => {
                   const state = answered && choice === current.romaji ? "correct" : answered && choice === selected ? "wrong" : "";
-                  return <button className={state} type="button" key={choice} onClick={() => answer(choice)} disabled={!canAnswer || answered}>{choice.toUpperCase()}</button>;
+                  return <button ref={choice === choices[0] ? choiceRef : undefined} className={state} type="button" key={choice} onClick={() => answer(choice)} disabled={!canAnswer || answered}>{choice.toUpperCase()}</button>;
                 })}
               </div>
             )}
@@ -193,7 +204,7 @@ export function QuickPractice({ mode, initialScript = "hiragana" }: QuickPractic
               <div className={`answer-feedback ${isCorrect ? "correct" : "wrong"}`} role="status">
                 {isCorrect ? <Check size={20} /> : <X size={20} />}
                 <div><strong>{isCorrect ? "Chính xác!" : `Đáp án: ${current.romaji.toUpperCase()}`}</strong><span>{current.character} = {current.romaji.toUpperCase()}</span></div>
-                <button type="button" onClick={next}>Tiếp theo <ArrowRight size={16} /></button>
+                <button ref={nextRef} type="button" onClick={next}>Tiếp theo <ArrowRight size={16} /></button>
               </div>
             )}
           </>

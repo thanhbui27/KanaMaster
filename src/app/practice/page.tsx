@@ -37,7 +37,7 @@ function TrackPanel({ script }: { script: KanaScript }) {
 export default function PracticePage() {
   return (
     <main className="practice-page">
-<PageHeading eyebrow="LUYỆN TẬP & KIỂM TRA" title="Một chút luyện tập, nhớ thêm một chút." description="Chọn bảng chữ và cách luyện phù hợp. Kết quả được lưu riêng cho Hiragana và Katakana." />
+<PageHeading eyebrow="LUYỆN TẬP & KIỂM TRA" title="Luyện tập Kana" description="Chọn bảng chữ và cách luyện phù hợp. Kết quả được lưu riêng cho Hiragana và Katakana." />
       <nav className="ui-feature-links" aria-label="Các cách ôn tập"><Link href="/repeat"><RotateCcw size={16} /> Repeat · Ôn theo lịch</Link><Link href="/minna">Từ vựng & quiz Minna</Link><Link href="/practice/speed">Thử thách 30 giây</Link></nav>
       <section className="track-panel-grid"><TrackPanel script="hiragana" /><TrackPanel script="katakana" /></section>
       <section className="featured-writing-card compact-feature">

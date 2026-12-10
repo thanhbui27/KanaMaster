@@ -1,7 +1,8 @@
 "use client";
 import Link from "next/link";
 import { useState } from "react";
-import { ArrowRight, BookOpen, Search, Sparkles } from "lucide-react";
+import { ArrowRight, BookOpen, Search } from "lucide-react";
+import { PageHeading } from "@/components/page-heading";
 import type { LessonSummary } from "@/lib/minna/types";
 import { decodeProgress } from "@/lib/minna/progress";
 import { useMinnaStore } from "./use-progress";
@@ -14,10 +15,7 @@ export function LessonList({ lessons }: { lessons: LessonSummary[] }) {
   const visible = lessons.filter(l => (range === "all" || (range === "first" ? l.id <= 25 : l.id > 25)) && `${l.id} ${l.title} ${l.topics.join(" ")}`.toLowerCase().includes(search.toLowerCase()));
   const started = available.filter(l => { const p = decodeProgress(data[l.id]); return p.learned.length || p.grammar.length || p.quiz.attempts || Object.keys(p.answers).length; });
   return <>
-    <section className="mn-hero">
-      <div><span className="mn-kicker"><Sparkles size={15} /> MỖI NGÀY, MỘT BƯỚC TIẾN</span><h1>Từ bảng chữ cái<br />đến <em>những câu đầu tiên.</em></h1><p>Học Minna no Nihongo theo từng bài: ghi nhớ từ vựng, hiểu ngữ pháp và thực hành ngay. Chọn nhịp học phù hợp với bạn.</p><Link className="mn-button primary" href={`/minna/${started[0]?.id ?? 1}`}>{started.length ? "Tiếp tục học" : "Bắt đầu từ bài 1"}<ArrowRight size={17} /></Link></div>
-      <div className="mn-hero-art" aria-hidden="true"><span>みんなの</span><strong>日本語</strong><small>HỌC · HIỂU · GHI NHỚ</small><i>あ</i></div>
-    </section>
+    <PageHeading eyebrow="MINNA NO NIHONGO" title="Học tiếng Nhật, từng bài một." description="Từ vựng, ngữ pháp và bài tập theo giáo trình. Chọn một bài để học hoặc tiếp tục phần còn dang dở." action={<Link className="ui-button primary" href={`/minna/${started[0]?.id ?? 1}`}>{started.length ? "Tiếp tục học" : "Bắt đầu bài 1"}<ArrowRight size={17} /></Link>} />
     <div className="mn-stat-grid"><div><strong>{available.length}<small> / {lessons.length}</small></strong><span>Bài học có dữ liệu</span></div><div><strong>{available.reduce((n, l) => n + l.vocabulary, 0).toLocaleString("vi-VN")}</strong><span>Mục từ vựng</span></div><div><strong>{ready ? started.length : "—"}</strong><span>Bài đã bắt đầu</span></div></div>
     <Link href="/minna/n5" className="mn-notes-banner"><BookOpen size={24} /><div><strong>Tổng hợp kiến thức N5 · Minna tập 1</strong><span>25 bài theo sách, ngữ pháp, từ vựng, bản dịch hội thoại, phụ lục và 14 chương Kanji.</span></div><ArrowRight size={20} /></Link>
     <Link href="/minna/notes" className="mn-notes-banner"><BookOpen size={24} /><div><strong>Lưu ý học tập · Nhật – Trung – Việt</strong><span>Số đếm, thời gian, trợ số từ và chia động từ — có phiên âm, ví dụ và những điểm dễ nhầm.</span></div><ArrowRight size={20} /></Link>

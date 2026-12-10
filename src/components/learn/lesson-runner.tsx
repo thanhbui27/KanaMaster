@@ -13,7 +13,7 @@ import {
   X,
 } from "lucide-react";
 import Link from "next/link";
-import { FormEvent, useEffect, useMemo, useState } from "react";
+import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
 import { HandwritingCanvas } from "@/components/handwriting/handwriting-canvas";
 import { KANA_BY_SCRIPT, type KanaEntry } from "@/data/kana";
 import {
@@ -45,9 +45,9 @@ const steps: Array<{
   label: string;
   icon: typeof CheckCircle2;
 }> = [
-  { id: "choice", label: "Choose", icon: CheckCircle2 },
-  { id: "typing", label: "Type", icon: Keyboard },
-  { id: "writing", label: "Write", icon: Pencil },
+  { id: "choice", label: "Nhận diện", icon: CheckCircle2 },
+  { id: "typing", label: "Gõ cách đọc", icon: Keyboard },
+  { id: "writing", label: "Luyện viết", icon: Pencil },
 ];
 
 function hashSeed(value: string) {
@@ -99,6 +99,9 @@ function createChoices(kana: KanaEntry, token: string) {
 }
 
 export function LessonRunner({ lesson }: LessonRunnerProps) {
+  const choiceRef = useRef<HTMLButtonElement>(null);
+  const nextRef = useRef<HTMLButtonElement>(null);
+  const answerRef = useRef<HTMLInputElement>(null);
   const [progress, setProgress] = useState<LearningProgress | null>(null);
   const [stepIndex, setStepIndex] = useState(0);
   const [kanaIndex, setKanaIndex] = useState(0);
@@ -137,6 +140,16 @@ export function LessonRunner({ lesson }: LessonRunnerProps) {
   );
   const choices = createChoices(currentKana, `${lesson.id}:${currentStep.id}:${kanaIndex}`);
   const nextLesson = LEARN_LESSONS.slice(lessonIndex + 1).find((item) => item.script === lesson.script);
+
+  useEffect(() => {
+    if (answerState !== "idle") return;
+    if (currentStep.id === "typing") answerRef.current?.focus();
+    else if (currentStep.id === "choice") choiceRef.current?.focus();
+  }, [answerState, currentStep.id, kanaIndex]);
+
+  useEffect(() => {
+    if (answerState !== "idle") nextRef.current?.focus();
+  }, [answerState]);
 
   const resetQuestion = () => {
     setSelected(null);
@@ -247,8 +260,7 @@ export function LessonRunner({ lesson }: LessonRunnerProps) {
           <LockKeyhole size={38} />
           <h1>Hoàn thành bài trước để tiếp tục.</h1>
           <p>
-            Lessons unlock one by one after every Kana in the current lesson is
-            completed.
+            Hoàn thành các bước trong bài hiện tại để mở bài tiếp theo.
           </p>
           <Link href="/learn">Về bảng chữ</Link>
         </section>
@@ -271,8 +283,7 @@ export function LessonRunner({ lesson }: LessonRunnerProps) {
           <Check size={38} />
           <h1>Đã hoàn thành bài học</h1>
           <p>
-            {lesson.kana.map((kana) => kana.character).join(" ")} is now
-            unlocked for review and practice.
+            {lesson.kana.map((kana) => kana.character).join(" ")} đã sẵn sàng để ôn tập và luyện thêm.
           </p>
           <div>
             <Link href="/learn">Tất cả bài học</Link>
@@ -304,7 +315,7 @@ export function LessonRunner({ lesson }: LessonRunnerProps) {
       </header>
 
       <section className="lesson-runner-card">
-        <div className="lesson-stepper" aria-label="Lesson stages">
+        <div className="lesson-stepper" aria-label="Các bước trong bài">
           {activeSteps.map((step, index) => {
             const Icon = step.icon;
             const state =
@@ -327,7 +338,7 @@ export function LessonRunner({ lesson }: LessonRunnerProps) {
         <div className="lesson-prompt">
           <span>
             {currentStep.id === "writing"
-              ? "WRITE THE KANA"
+              ? "VIẾT CHỮ KANA"
               : currentStep.id === "typing"
                 ? "NHẬP CÁCH ĐỌC"
                 : "CHỌN CÁCH ĐỌC"}
@@ -339,7 +350,7 @@ export function LessonRunner({ lesson }: LessonRunnerProps) {
           </h1>
           <p>
             {currentStep.id === "writing"
-              ? "Write the Japanese character in the box."
+              ? "Viết chữ Kana tương ứng trong ô bên dưới."
               : "Chữ này đọc như thế nào?"}
           </p>
         </div>
@@ -355,6 +366,7 @@ export function LessonRunner({ lesson }: LessonRunnerProps) {
                     : "";
               return (
                 <button
+                  ref={choice === choices[0] ? choiceRef : undefined}
                   className={state}
                   disabled={answerState === "correct"}
                   key={choice}
@@ -374,12 +386,13 @@ export function LessonRunner({ lesson }: LessonRunnerProps) {
             onSubmit={submitTyping}
           >
             <input
+              ref={answerRef}
               autoCapitalize="none"
               autoCorrect="off"
               aria-label="Cách đọc Kana"
               disabled={answerState === "correct"}
               onChange={(event) => setTypedAnswer(event.target.value)}
-              placeholder="Type romaji..."
+              placeholder="Nhập Romaji…"
               value={typedAnswer}
             />
             <button
@@ -408,7 +421,7 @@ export function LessonRunner({ lesson }: LessonRunnerProps) {
                 onClick={() => setStrokes((value) => value.slice(0, -1))}
                 type="button"
               >
-                <RotateCcw size={16} /> Undo
+                <RotateCcw size={16} /> Hoàn tác
               </button>
               <button
                 disabled={strokes.length === 0 || answerState === "correct"}
@@ -419,7 +432,7 @@ export function LessonRunner({ lesson }: LessonRunnerProps) {
                 }}
                 type="button"
               >
-                <Eraser size={16} /> Clear
+                <Eraser size={16} /> Xóa
               </button>
               <button
                 disabled={
@@ -430,7 +443,7 @@ export function LessonRunner({ lesson }: LessonRunnerProps) {
                 onClick={checkWriting}
                 type="button"
               >
-                {checkingWriting ? "Checking..." : "Check writing"}
+                {checkingWriting ? "Đang kiểm tra…" : "Kiểm tra"}
               </button>
             </div>
           </div>
@@ -445,8 +458,8 @@ export function LessonRunner({ lesson }: LessonRunnerProps) {
             <div>
               <strong>
                 {answerState === "correct"
-                  ? "Good"
-                  : `Answer: ${currentKana.romaji.toUpperCase()}`}
+                  ? "Chính xác!"
+                  : `Đáp án: ${currentKana.romaji.toUpperCase()}`}
               </strong>
               <span>
                 {currentKana.character} = {currentKana.romaji.toUpperCase()}
@@ -456,11 +469,11 @@ export function LessonRunner({ lesson }: LessonRunnerProps) {
               </span>
             </div>
             {answerState === "correct" ? (
-              <button type="button" onClick={advance}>
-                Next <ArrowRight size={16} />
+              <button ref={nextRef} type="button" onClick={advance}>
+                Tiếp theo <ArrowRight size={16} />
               </button>
             ) : (
-              <button type="button" onClick={resetQuestion}>
+              <button ref={nextRef} type="button" onClick={resetQuestion}>
                 Thử lại
               </button>
             )}

@@ -1,4 +1,5 @@
 "use client";
+import { AlphabetSwitch } from "@/components/alphabet-switch";
 import { PageHeading } from "@/components/page-heading";
 
 import { ArrowRight, Check, LockKeyhole } from "lucide-react";
@@ -33,10 +34,7 @@ export function LearnPageClient({ initialScript = "hiragana" }: { initialScript?
       <PageHeading eyebrow="BẢNG CHỮ CÁI" title="Học Kana theo từng nhóm âm." description="Chọn Hiragana hoặc Katakana. Hoàn thành từng bài để mở nhóm chữ tiếp theo." />
 
       <nav className="ui-feature-links" aria-label="Nguồn học"><Link href="/learn" aria-current="page">Bảng chữ cái</Link><Link href="/minna">Minna no Nihongo</Link><Link href="/minna/notes">Sổ tay ngôn ngữ</Link></nav>
-      <div className="track-switch" role="group" aria-label="Kana learning track">
-        <button className={script === "hiragana" ? "active" : ""} onClick={() => setScript("hiragana")} type="button">ひ Hiragana</button>
-        <button className={script === "katakana" ? "active" : ""} onClick={() => setScript("katakana")} type="button">カ Katakana</button>
-      </div>
+      <AlphabetSwitch value={script} onChange={setScript} />
 
       <section className="learn-summary-grid" aria-label="Learning summary">
         <article className={script === "hiragana" ? "selected" : ""}><span>Hiragana</span><strong>{hiraganaDone} / {KANA_BY_SCRIPT.hiragana.length}</strong></article>
@@ -56,8 +54,8 @@ export function LearnPageClient({ initialScript = "hiragana" }: { initialScript?
               <span className="full-lesson-number">{completed ? <Check size={20} /> : unlocked ? lesson.number : <LockKeyhole size={18} />}</span>
               <span>
                 <small>BÀI {lesson.number} · {state.toUpperCase()}</small>
-                <strong>{lesson.kana.map((kana) => kana.character).join(" ")}</strong>
-                <em>{lesson.kana.length} chữ · {lesson.supportsWriting ? "Nhận diện, gõ, viết" : "Nhận diện và gõ"}</em>
+                <strong lang="ja">{lesson.kana.map((kana) => kana.character).join(" ")}</strong>
+                <em>{lesson.rowLabel} · {lesson.kana.map(kana => kana.romaji).join(" · ")}</em>
               </span>
               {unlocked && <ArrowRight size={20} />}
             </>
@@ -65,12 +63,11 @@ export function LearnPageClient({ initialScript = "hiragana" }: { initialScript?
           return (
             <Fragment key={lesson.id}>
               {(!previous || previous.category !== lesson.category) && (
-                <div className="lesson-group-heading"><strong>{KANA_CATEGORY_LABELS[lesson.category]}</strong><span>{lesson.description}</span></div>
+                <div className="lesson-group-heading"><h2>{KANA_CATEGORY_LABELS[lesson.category]}</h2><span>{lesson.description}</span></div>
               )}
-              <div className="lesson-row-heading"><strong>{lesson.rowLabel}</strong><span>{lesson.kana.map((kana) => kana.romaji).join(" · ")}</span></div>
               {unlocked
                 ? <Link className={className} href={`/learn/${lesson.id}`} id={`lesson-${script}-${lesson.number}`}>{content}</Link>
-                : <div className={className} id={`lesson-${script}-${lesson.number}`}>{content}</div>}
+                : <div className={className} aria-disabled="true" title="Hoàn thành bài trước để mở bài này" id={`lesson-${script}-${lesson.number}`}>{content}</div>}
             </Fragment>
           );
         })}

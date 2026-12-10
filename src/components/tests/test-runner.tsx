@@ -31,6 +31,8 @@ export function TestRunner({ script, kind }: { script: KanaScript; kind: Standar
   const [startedAt, setStartedAt] = useState(0);
   const [finishedAt, setFinishedAt] = useState(0);
   const [validation, setValidation] = useState("");
+  const answerRef = useRef<HTMLInputElement>(null);
+  const nextRef = useRef<HTMLButtonElement>(null);
   const answerLocked = useRef(false);
   const timeoutAdvance = useRef<ReturnType<typeof setTimeout> | null>(null);
   const activeQuestionToken = useRef(0);
@@ -43,6 +45,12 @@ export function TestRunner({ script, kind }: { script: KanaScript; kind: Standar
     progress.tracks[script],
   ).length, [kind, progress.tracks, script, settings]);
   const canStart = settings.categories.length > 0 && settings.rows.length > 0 && setupQuestionCount > 0;
+
+  useEffect(() => {
+    if (phase !== "running") return;
+    if (feedback) nextRef.current?.focus();
+    else answerRef.current?.focus();
+  }, [feedback, phase, questionIndex]);
 
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
@@ -89,7 +97,7 @@ export function TestRunner({ script, kind }: { script: KanaScript; kind: Standar
   const grade = useCallback((rawAnswer: string, timedOut = false, token = activeQuestionToken.current) => {
     if (token !== activeQuestionToken.current || !currentQuestion || answerLocked.current) return;
     if (!timedOut && !rawAnswer.trim()) {
-      setValidation("Enter an answer, or use Skip.");
+      setValidation("Nhập câu trả lời hoặc chọn Bỏ qua.");
       return;
     }
     answerLocked.current = true;
@@ -135,7 +143,7 @@ export function TestRunner({ script, kind }: { script: KanaScript; kind: Standar
     if (timeoutAdvance.current) clearTimeout(timeoutAdvance.current);
     activeQuestionToken.current += 1;
     if (!retryQuestions && (!settings.categories.length || !settings.rows.length)) {
-      setValidation("Select at least one Kana category and row.");
+      setValidation("Chọn ít nhất một nhóm chữ và hàng âm.");
       return;
     }
     writeTestSettings(script, kind, settings);
@@ -153,7 +161,7 @@ export function TestRunner({ script, kind }: { script: KanaScript; kind: Standar
     setRemaining(Math.max(5, settings.secondsPerQuestion));
     setFinishedAt(0);
     setPhase(nextQuestions.length ? "running" : "setup");
-    if (!nextQuestions.length) setValidation("No questions match these settings. Choose another group or difficulty.");
+    if (!nextQuestions.length) setValidation("Không có câu phù hợp. Hãy đổi nhóm chữ hoặc độ khó.");
   };
 
   const submit = (event: FormEvent) => {
@@ -194,7 +202,7 @@ export function TestRunner({ script, kind }: { script: KanaScript; kind: Standar
           <KanaScopeSelector script={script} settings={settings} onChange={(next) => { setSettings(next); setValidation(""); }} />
           {setupQuestionCount > 0 && <p className="scope-availability">{setupQuestionCount} câu phù hợp{settings.questionCount !== "unlimited" && settings.questionCount > setupQuestionCount ? ` · bài này sẽ dùng cả ${setupQuestionCount} câu` : ""}.</p>}
           {settings.categories.length > 0 && settings.rows.length > 0 && setupQuestionCount === 0 && <p className="form-error" role="alert">Không có câu phù hợp. Hãy chọn thêm nhóm chữ hoặc đổi độ khó.</p>}
-          {validation && <p className="form-error" role="alert">{validation}</p>}
+          {validation && <p id="test-validation" className="form-error" role="alert">{validation}</p>}
           <button className="primary-button test-start-button" type="button" disabled={!canStart} onClick={() => start()}>Bắt đầu kiểm tra {scriptLabel} <ArrowRight size={18} /></button>
         </section>
       )}
@@ -208,15 +216,15 @@ export function TestRunner({ script, kind }: { script: KanaScript; kind: Standar
             <p>{currentQuestion.direction === "romaji-to-kana" ? `Đây là chữ ${scriptLabel} nào?` : "Cách đọc của chữ này là gì?"}</p>
           </div>
           <form className="typing-form test-answer-form" onSubmit={submit}>
-            <input autoFocus value={input} onChange={(event) => setInput(event.target.value)} disabled={Boolean(feedback)} placeholder={currentQuestion.direction === "romaji-to-kana" ? `Nhập ${scriptLabel}…` : "Nhập Romaji…"} autoCapitalize="none" autoCorrect="off" />
+            <input ref={answerRef} aria-label={currentQuestion.direction === "romaji-to-kana" ? "Chữ Kana" : "Cách đọc Romaji"} aria-invalid={!!validation} aria-describedby={validation ? "test-validation" : undefined} value={input} onChange={(event) => setInput(event.target.value)} disabled={Boolean(feedback)} placeholder={currentQuestion.direction === "romaji-to-kana" ? `Nhập ${scriptLabel}…` : "Nhập Romaji…"} autoCapitalize="none" autoCorrect="off" />
             {!feedback && <div className="test-submit-row"><button type="button" className="skip-button" onClick={() => grade("", true)}>Bỏ qua</button><button type="submit">Kiểm tra</button></div>}
           </form>
-          {validation && <p className="form-error" role="alert">{validation}</p>}
+          {validation && <p id="test-validation" className="form-error" role="alert">{validation}</p>}
           {feedback && (
             <div className={`answer-feedback ${feedback.correct ? "correct" : "wrong"}`} role="status">
               {feedback.correct ? <Check size={20} /> : <X size={20} />}
               <div><strong>{feedback.correct ? "Chính xác!" : feedback.timedOut ? "Hết giờ" : "Chưa chính xác"}</strong><span>Đáp án: {feedback.question.answer}</span></div>
-              {!feedback.timedOut && <button type="button" onClick={() => moveNext()}>Tiếp theo <ArrowRight size={16} /></button>}
+              {!feedback.timedOut && <button ref={nextRef} type="button" onClick={() => moveNext()}>Tiếp theo <ArrowRight size={16} /></button>}
             </div>
           )}
         </section>
