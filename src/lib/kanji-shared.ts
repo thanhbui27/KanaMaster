@@ -18,6 +18,9 @@ export type KanjiEntry = {
   kunyomi: string;
   onyomi: string;
   mnemonicText: string[];
+  slideExamples?: { word: string; reading: string; meaning: string; slide: number }[];
+  exampleText?: string[];
+  slideSource?: { file: string; slides: number[] };
   strokes: number | null;
   exampleWord: string;
   exampleReading: string;

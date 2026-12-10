@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- Standalone CommonJS data test. */
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
@@ -40,10 +41,13 @@ for (const chapter of index) {
   total += entries.length;
 }
 
-assert.equal(index.length, 8);
-assert.equal(total, 95);
-assert.equal(total, 95);
-assert.equal(levelLists.N5.length, 139);
+assert.equal(index.length, 14);
+assert.equal(total, 161);
+assert.equal(levelLists.N5.length, 174);
+assert.deepEqual(levelLists.N5.slice(0, total), index.flatMap(chapter => chapter.kanji), 'N5 starts in slide chapter order');
+const lastChapter = JSON.parse(fs.readFileSync(path.join(root, 'chapter-14.json'), 'utf8'));
+assert.equal(lastChapter.find(e => e.kanji === '分').meaning, 'phân chia, phút', 'Keep wrapped meaning');
+assert.equal(lastChapter.find(e => e.kanji === '高').kunyomi, 'たか・い、たか・まる、たか・める', 'Separate wrapped readings');
 assert.equal(Object.keys(n5Additions).length, 44);
 for (const character of characters) assert.equal(levelByCharacter.get(character), "N5", `${character} must remain N5`);
 for (const [character, addition] of Object.entries(n5Additions)) {

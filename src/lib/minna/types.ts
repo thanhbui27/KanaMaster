@@ -7,7 +7,7 @@ export type Block =
   | { type: "media"; kind: string; url: string; alt: string };
 export type Section = { id: string; title: string; kind: string; blocks: Block[]; text: string; ruby: Ruby[]; media: Media[]; links: { text: string; url: string }[] };
 export type RawLesson = { lesson: number; title: string; sourceUrl: string; sections: Section[] };
-export type Vocabulary = { id: string; kana: string; kanji: string; meaning: string };
+export type Vocabulary = { id: string; kana: string; kanji: string; meaning: string; sourcePage?: number };
 export type ExercisePart = { type: "text"; text: string } | { type: "input"; id: string; options?: string[] };
 export type ExerciseSolution = { exerciseId: string; question: string; context: string; status: "reference" | "sample" | "source-issue"; answers: string[][]; explanation: string };
 export type SolutionFile = { lesson: number; sourceUrl: string; provenance: string; solutions: ExerciseSolution[] };

@@ -55,7 +55,39 @@
         4,
         5
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "日曜日",
+        "reading": "にちようび",
+        "meaning": "Chủ nhật",
+        "slide": 13
+      },
+      {
+        "word": "二日",
+        "reading": "ふつか",
+        "meaning": "Mùng 2",
+        "slide": 14
+      },
+      {
+        "word": "日本",
+        "reading": "にほん",
+        "meaning": "Nhật Bản",
+        "slide": 14
+      },
+      {
+        "word": "母の日",
+        "reading": "ははのひ",
+        "meaning": "Ngày của mẹ",
+        "slide": 14
+      },
+      {
+        "word": "明日",
+        "reading": "あした",
+        "meaning": "Ngày mai",
+        "slide": 30
+      }
+    ]
   },
   {
     "id": "ch03-02",
@@ -95,7 +127,15 @@
         7,
         8
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "白い雪",
+        "reading": "しろいゆき",
+        "meaning": "Tuyết trắng",
+        "slide": 13
+      }
+    ]
   },
   {
     "id": "ch03-03",
@@ -136,7 +176,8 @@
         10,
         11
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch03-04",
@@ -189,7 +230,15 @@
         18,
         19
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "今月",
+        "reading": "こんげつ",
+        "meaning": "Tháng này",
+        "slide": 29
+      }
+    ]
   },
   {
     "id": "ch03-05",
@@ -241,7 +290,21 @@
         21,
         22
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "明るい",
+        "reading": "あかるい",
+        "meaning": "Sáng",
+        "slide": 28
+      },
+      {
+        "word": "明日",
+        "reading": "あした",
+        "meaning": "Ngày mai",
+        "slide": 30
+      }
+    ]
   },
   {
     "id": "ch03-06",
@@ -294,7 +357,21 @@
         24,
         25
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "朝食",
+        "reading": "ちょうしょく",
+        "meaning": "Bữa sáng",
+        "slide": 27
+      },
+      {
+        "word": "今朝",
+        "reading": "けさ",
+        "meaning": "Sáng nay",
+        "slide": 31
+      }
+    ]
   },
   {
     "id": "ch03-07",
@@ -344,7 +421,8 @@
         35,
         36
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch03-08",
@@ -384,7 +462,8 @@
         38,
         39
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch03-09",
@@ -431,7 +510,8 @@
         41,
         42
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch03-10",
@@ -486,7 +566,27 @@
         49,
         50
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "小さい",
+        "reading": "ちいさい",
+        "meaning": "Nhỏ, bé",
+        "slide": 58
+      },
+      {
+        "word": "小学校",
+        "reading": "しょうがっこう",
+        "meaning": "Trường tiểu học",
+        "slide": 59
+      },
+      {
+        "word": "小説",
+        "reading": "しょうせつ",
+        "meaning": "Tiểu thuyết",
+        "slide": 59
+      }
+    ]
   },
   {
     "id": "ch03-11",
@@ -531,7 +631,15 @@
         52,
         53
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "少し",
+        "reading": "すこし",
+        "meaning": "Một chút",
+        "slide": 59
+      }
+    ]
   },
   {
     "id": "ch03-12",
@@ -578,6 +686,14 @@
         55,
         56
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "東京",
+        "reading": "とうきょう",
+        "meaning": "Tokyo",
+        "slide": 58
+      }
+    ]
   }
 ]

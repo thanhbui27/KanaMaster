@@ -1,0 +1,655 @@
+[
+  {
+    "id": "ch10-01",
+    "chapter": 10,
+    "order": 1,
+    "kanji": "寺",
+    "hanViet": "TỰ",
+    "meaning": "chùa",
+    "kunyomi": "てら",
+    "onyomi": "ジ",
+    "mnemonicText": [
+      "Mỗi  TẤC 寸 (đơn vị đo cổ ~3cm) ĐẤT 土 ở trong",
+      "CHÙA 寺 đều rất quý giá."
+    ],
+    "introText": [
+      "Ý nghĩa: chùa",
+      "KUN: てら",
+      "ON  : ジ",
+      "Tự",
+      "CÁCH NHỚ:",
+      "Mỗi  TẤC 寸 (đơn vị đo cổ ~3cm) ĐẤT 土 ở trong",
+      "CHÙA 寺 đều rất quý giá.",
+      "寺",
+      "THỔ",
+      "THỐN"
+    ],
+    "exampleText": [
+      "お寺",
+      "ngôi chùa",
+      "てら",
+      "寺",
+      "Ý nghĩa: chùa",
+      "KUN: てら",
+      "ON  : ジ",
+      "Tự"
+    ],
+    "source": {
+      "file": "10. Tổng hợp Kanji chương 10.pptx",
+      "slides": [
+        3,
+        4,
+        5
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch10-02",
+    "chapter": 10,
+    "order": 2,
+    "kanji": "時",
+    "hanViet": "THỜI",
+    "meaning": "thời gian",
+    "kunyomi": "とき",
+    "onyomi": "ジ",
+    "mnemonicText": [
+      "Chủ NHẬT 日 dành",
+      "THỜI GIAN 時 lên CHÙA 寺"
+    ],
+    "introText": [
+      "Ý nghĩa: thời gian",
+      "KUN: とき",
+      "ON  : ジ",
+      "Thời",
+      "CÁCH NHỚ:",
+      "Chủ NHẬT 日 dành",
+      "THỜI GIAN 時 lên CHÙA 寺",
+      "NHẬT"
+    ],
+    "exampleText": [
+      "時計",
+      "đồng hồ",
+      "と",
+      "時々",
+      "何時",
+      "時間",
+      "thi thoảng",
+      "mấy giờ",
+      "thời gian",
+      "とき",
+      "じ",
+      "じ",
+      "どき",
+      "なん",
+      "かん",
+      "時",
+      "Ý nghĩa: thời gian",
+      "KUN: とき",
+      "ON  : ジ",
+      "Thời",
+      "けい"
+    ],
+    "source": {
+      "file": "10. Tổng hợp Kanji chương 10.pptx",
+      "slides": [
+        6,
+        7,
+        8
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "何時",
+        "reading": "なんじ",
+        "meaning": "Mấy giờ",
+        "slide": 26
+      }
+    ]
+  },
+  {
+    "id": "ch10-03",
+    "chapter": 10,
+    "order": 3,
+    "kanji": "待",
+    "hanViet": "ĐÃI",
+    "meaning": "chờ",
+    "kunyomi": "ま・つ",
+    "onyomi": "タイ",
+    "mnemonicText": [
+      "ĐI 彳 lên CHÙA 寺",
+      "và đứng ĐỢI 待 bạn"
+    ],
+    "introText": [
+      "Ý nghĩa: chờ",
+      "KUN: ま・つ",
+      "ON  : タイ",
+      "Đãi",
+      "CÁCH NHỚ:",
+      "ĐI 彳 lên CHÙA 寺",
+      "và đứng ĐỢI 待 bạn",
+      "XÍCH"
+    ],
+    "exampleText": [
+      "待ちます",
+      "chờ, đợi",
+      "ま",
+      "お待ちください",
+      "お待たせしました",
+      "招待します",
+      "vui lòng chờ",
+      "xin lỗi vì đã để",
+      "bạn phải chờ",
+      "mời",
+      "ま",
+      "ま",
+      "たい",
+      "しょう",
+      "待",
+      "Ý nghĩa: chờ",
+      "KUN: ま・つ",
+      "ON  : タイ",
+      "Đãi"
+    ],
+    "source": {
+      "file": "10. Tổng hợp Kanji chương 10.pptx",
+      "slides": [
+        9,
+        10,
+        11
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch10-04",
+    "chapter": 10,
+    "order": 4,
+    "kanji": "何",
+    "hanViet": "HÀ",
+    "meaning": "cái gì",
+    "kunyomi": "なん、なに",
+    "onyomi": "カ",
+    "mnemonicText": [
+      "Hành lý trên vai",
+      "đang vác  CÁI GÌ 何 vậy"
+    ],
+    "introText": [
+      "Ý nghĩa: cái gì",
+      "KUN: なん、なに",
+      "ON  : カ",
+      "Hà",
+      "CÁCH NHỚ:",
+      "Hành lý trên vai",
+      "đang vác  CÁI GÌ 何 vậy",
+      "何",
+      "NHÂN ĐỨNG"
+    ],
+    "exampleText": [
+      "何",
+      "cái gì",
+      "なに/なん",
+      "何歳",
+      "何階",
+      "何時",
+      "bao nhiêu tuổi",
+      "tầng mấy",
+      "mấy giờ",
+      "なん",
+      "なん",
+      "じ",
+      "さい",
+      "がい",
+      "なん",
+      "KUN: なん、なに",
+      "ON  : カ",
+      "Hà",
+      "何",
+      "Ý nghĩa: cái gì"
+    ],
+    "source": {
+      "file": "10. Tổng hợp Kanji chương 10.pptx",
+      "slides": [
+        16,
+        17,
+        18
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "何時",
+        "reading": "なんじ",
+        "meaning": "Mấy giờ",
+        "slide": 26
+      },
+      {
+        "word": "何歳",
+        "reading": "なんさい",
+        "meaning": "Bao nhiêu tuổi",
+        "slide": 27
+      },
+      {
+        "word": "何階",
+        "reading": "なんがい",
+        "meaning": "Tầng mấy",
+        "slide": 27
+      }
+    ]
+  },
+  {
+    "id": "ch10-05",
+    "chapter": 10,
+    "order": 5,
+    "kanji": "荷",
+    "hanViet": "HÀ",
+    "meaning": "hành lý",
+    "kunyomi": "に",
+    "onyomi": "カ",
+    "mnemonicText": [
+      "Người vác HÀNH LÝ 荷,",
+      "đầu đội mũ làm bằng CỎ 艹"
+    ],
+    "introText": [
+      "Ý nghĩa: hành lý",
+      "KUN: に",
+      "ON  : カ",
+      "Hà",
+      "CÁCH NHỚ:",
+      "Người vác HÀNH LÝ 荷,",
+      "đầu đội mũ làm bằng CỎ 艹",
+      "THẢO"
+    ],
+    "exampleText": [
+      "荷物",
+      "hành lí",
+      "に",
+      "荷",
+      "Ý nghĩa: hành lý",
+      "KUN: に",
+      "ON  : カ",
+      "Hà",
+      "もつ"
+    ],
+    "source": {
+      "file": "10. Tổng hợp Kanji chương 10.pptx",
+      "slides": [
+        19,
+        20,
+        21
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "荷物",
+        "reading": "にもつ",
+        "meaning": "Hành lý",
+        "slide": 26
+      }
+    ]
+  },
+  {
+    "id": "ch10-06",
+    "chapter": 10,
+    "order": 6,
+    "kanji": "歌",
+    "hanViet": "CA",
+    "meaning": "ca hát",
+    "kunyomi": "うた、うた・う",
+    "onyomi": "カ",
+    "mnemonicText": [
+      "Hình ảnh miệng",
+      "đang hát"
+    ],
+    "introText": [
+      "Ý nghĩa: ca hát",
+      "KUN:うた、うた・う",
+      "ON  : カ",
+      "Ca",
+      "CÁCH NHỚ:",
+      "Hình ảnh miệng",
+      "đang hát"
+    ],
+    "exampleText": [
+      "歌",
+      "bài hát",
+      "うた",
+      "歌います",
+      "歌手",
+      "hát",
+      "ca sĩ",
+      "うた",
+      "か",
+      "しゅ",
+      "歌",
+      "Ý nghĩa: ca hát",
+      "KUN:うた、うた・う",
+      "ON  : カ",
+      "Ca"
+    ],
+    "source": {
+      "file": "10. Tổng hợp Kanji chương 10.pptx",
+      "slides": [
+        22,
+        23,
+        24
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "歌手",
+        "reading": "かしゅ",
+        "meaning": "Ca sĩ",
+        "slide": 27
+      }
+    ]
+  },
+  {
+    "id": "ch10-07",
+    "chapter": 10,
+    "order": 7,
+    "kanji": "目",
+    "hanViet": "MỤC",
+    "meaning": "mắt",
+    "kunyomi": "め、ま",
+    "onyomi": "モク、ボク",
+    "mnemonicText": [
+      "Hình ảnh MẮT 目",
+      "có con ngươi ở trong"
+    ],
+    "introText": [
+      "Ý nghĩa: mắt",
+      "KUN: め、ま",
+      "ON  : モク、ボク",
+      "Mục",
+      "目",
+      "CÁCH NHỚ:",
+      "Hình ảnh MẮT 目",
+      "có con ngươi ở trong"
+    ],
+    "exampleText": [
+      "目覚まし時計",
+      "đồng hồ báo thức",
+      "め",
+      "目的",
+      "目指します",
+      "mục đích",
+      "nhắm, hướng đến",
+      "(mục tiêu)",
+      "もく",
+      "め",
+      "ざ",
+      "Ý nghĩa: mắt",
+      "KUN: め、ま",
+      "ON  : モク、ボク",
+      "Mục",
+      "目",
+      "ざ                ど  けい",
+      "てき"
+    ],
+    "source": {
+      "file": "10. Tổng hợp Kanji chương 10.pptx",
+      "slides": [
+        30,
+        31,
+        32
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch10-08",
+    "chapter": 10,
+    "order": 8,
+    "kanji": "見",
+    "hanViet": "KIẾN",
+    "meaning": "nhìn, chứng kiến",
+    "kunyomi": "み・る",
+    "onyomi": "ケン",
+    "mnemonicText": [
+      "Một người dùng",
+      "ĐÔI CHÂN 儿 bước đi và dùng đôi MẮT 目 của mình để QUAN SÁT 見"
+    ],
+    "introText": [
+      "Ý nghĩa: nhìn, chứng kiến",
+      "KUN: み・る",
+      "ON  : ケン",
+      "Kiến",
+      "CÁCH NHỚ:",
+      "Một người dùng",
+      "ĐÔI CHÂN 儿 bước đi và dùng đôi MẮT 目 của mình để QUAN SÁT 見",
+      "NHÂN ĐI"
+    ],
+    "exampleText": [
+      "お花見",
+      "ngắm hoa",
+      "み",
+      "お見舞い",
+      "意見",
+      "見学します",
+      "thăm hỏi (người bệnh)",
+      "ý kiến",
+      "tham quan với mục đích học tập",
+      "み",
+      "けん",
+      "けん",
+      "ま",
+      "い",
+      "がく",
+      "見",
+      "はな",
+      "Ý nghĩa: nhìn, chứng kiến",
+      "KUN: み・る",
+      "ON  : ケン",
+      "Kiến",
+      "発見します",
+      "phát hiện, tìm ra",
+      "けん",
+      "はっ"
+    ],
+    "source": {
+      "file": "10. Tổng hợp Kanji chương 10.pptx",
+      "slides": [
+        33,
+        34,
+        35
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch10-09",
+    "chapter": 10,
+    "order": 9,
+    "kanji": "自",
+    "hanViet": "TỰ",
+    "meaning": "bản thân mình",
+    "kunyomi": "みずか・ら",
+    "onyomi": "シ、ジ",
+    "mnemonicText": [
+      "Chỉ tay vào mũi 自 (kanji trong tiếng Nhật xưa)",
+      "nói về BẢN THÂN MÌNH 自"
+    ],
+    "introText": [
+      "Ý nghĩa: bản thân mình",
+      "KUN: みずか・ら",
+      "ON  : シ、ジ",
+      "Tự",
+      "CÁCH NHỚ:",
+      "Chỉ tay vào mũi 自 (kanji trong tiếng Nhật xưa)",
+      "nói về BẢN THÂN MÌNH 自"
+    ],
+    "exampleText": [
+      "自転車",
+      "xe đạp",
+      "じ",
+      "自動車",
+      "自分で",
+      "自由に",
+      "xe hơi, xe ô tô",
+      "tự mình",
+      "tự do",
+      "じ",
+      "じ",
+      "じ",
+      "どうしゃ",
+      "ぶん",
+      "ゆう",
+      "自",
+      "てんしゃ",
+      "自然",
+      "tự nhiên",
+      "し",
+      "ぜん",
+      "Ý nghĩa: bản thân mình",
+      "KUN: みずか・ら",
+      "ON  : シ、ジ",
+      "Tự"
+    ],
+    "source": {
+      "file": "10. Tổng hợp Kanji chương 10.pptx",
+      "slides": [
+        36,
+        37,
+        38
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch10-10",
+    "chapter": 10,
+    "order": 10,
+    "kanji": "貝",
+    "hanViet": "BỐI",
+    "meaning": "con sò",
+    "kunyomi": "かい",
+    "onyomi": "---",
+    "mnemonicText": [
+      "Mô phỏng trực tiếp từ hình ảnh con ốc xà cừ (họ nhà SÒ 貝)"
+    ],
+    "introText": [
+      "Ý nghĩa: con sò",
+      "KUN: かい",
+      "ON  : ---",
+      "Bối",
+      "貝",
+      "CÁCH NHỚ:",
+      "Mô phỏng trực tiếp từ hình ảnh con ốc xà cừ (họ nhà SÒ 貝)"
+    ],
+    "exampleText": [
+      "貝",
+      "con sò",
+      "かい",
+      "Ý nghĩa: con sò",
+      "KUN: かい",
+      "ON  : ---",
+      "Bối",
+      "貝"
+    ],
+    "source": {
+      "file": "10. Tổng hợp Kanji chương 10.pptx",
+      "slides": [
+        41,
+        42,
+        43
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch10-11",
+    "chapter": 10,
+    "order": 11,
+    "kanji": "買",
+    "hanViet": "MÃI",
+    "meaning": "mua",
+    "kunyomi": "か・う",
+    "onyomi": "バイ",
+    "mnemonicText": [
+      "Mang LƯỚI 罒 đi bắt ốc xà cừ (SÒ貝), rồi mang",
+      "đi MUA 買 hàng.",
+      "(cái lưới)"
+    ],
+    "introText": [
+      "Ý nghĩa: mua",
+      "KUN: か・う",
+      "ON  : バイ",
+      "Mãi",
+      "CÁCH NHỚ:",
+      "Mang LƯỚI 罒 đi bắt ốc xà cừ (SÒ貝), rồi mang",
+      "đi MUA 買 hàng.",
+      "VÕNG",
+      "(cái lưới)"
+    ],
+    "exampleText": [
+      "買います",
+      "mua",
+      "か",
+      "買",
+      "Ý nghĩa: mua",
+      "KUN: か・う",
+      "ON  : バイ",
+      "Mãi",
+      "買い物します",
+      "mua sắm",
+      "か",
+      "もの"
+    ],
+    "source": {
+      "file": "10. Tổng hợp Kanji chương 10.pptx",
+      "slides": [
+        44,
+        45,
+        46
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch10-12",
+    "chapter": 10,
+    "order": 12,
+    "kanji": "具",
+    "hanViet": "CỤ",
+    "meaning": "dụng cụ",
+    "kunyomi": "---",
+    "onyomi": "グ",
+    "mnemonicText": [
+      "Cắt đôi CON SÒ 貝",
+      "làm DỤNG CỤ 具"
+    ],
+    "introText": [
+      "Ý nghĩa: dụng cụ",
+      "KUN: ---",
+      "ON  : グ",
+      "Cụ",
+      "CÁCH NHỚ:",
+      "Cắt đôi CON SÒ 貝",
+      "làm DỤNG CỤ 具"
+    ],
+    "exampleText": [
+      "具合",
+      "tình trạng, trạng thái",
+      "ぐ",
+      "具",
+      "道具",
+      "dụng cụ",
+      "ぐ",
+      "どう",
+      "Ý nghĩa: dụng cụ",
+      "KUN: ---",
+      "ON  : グ",
+      "Cụ",
+      "あい"
+    ],
+    "source": {
+      "file": "10. Tổng hợp Kanji chương 10.pptx",
+      "slides": [
+        47,
+        48,
+        49
+      ]
+    },
+    "slideExamples": []
+  }
+]

@@ -56,8 +56,8 @@ and calendar export regression checks.
 ## Kanji
 
 Open `/kanji` from Home or the navigation to study 2,383 characters across
-N5–N1. The original 95 characters remain in N5; 44 more were added from the
-Mochi and OpenJLPT reference lists. Study in 12-character lessons or browse by
+N5–N1. N5 contains 174 characters: 161 from the learner's 14 numbered Kanji
+PPTX chapters, followed by 13 remaining Mochi/OpenJLPT additions. Study in 12-character lessons or browse by
 dictionary radical. Flashcards, quizzes, example words, and local progress are
 available. Imported N4–N1 meanings are currently labeled in English.
 Each level has a searchable reference, flashcards, and a multiple-choice meaning
@@ -69,8 +69,10 @@ JLPT does not publish official kanji lists for each level.
 The interpunct in a kunyomi reading
 marks the boundary before kana written after the kanji (for example,
 `おお・きい` → `大きい`). Source slide text is kept in the JSON files, while the
-learning UI uses the reviewed fields and mnemonic text; the slide examples have
-not yet been paired into structured word, reading, and meaning records.
+learning UI shows mnemonic text, source examples, and 162 structured
+word/reading/meaning records recovered from explicit answers in the slides.
+The N5 handbook also exposes all 783 slides as extracted text. Images and
+PowerPoint animation effects are not part of that text extraction.
 
 ## PWA assets
 
@@ -87,6 +89,33 @@ Learning progress and install-banner dismissal are stored in browser `localStora
 Open `/practice/handwriting` to use the on-device writing recognizer. It supports mouse, touch and stylus pointer events, per-stroke undo/redo, optional practice guides, a no-hint test mode, Audio → Writing prompts, confidence handling and separate writing-mastery storage. The recognizer implements a provider-independent `HandwritingRecognizer` interface, so a future vision API or on-device ML model can replace the current local template engine without changing the UI.
 
 ## Minna no Nihongo
+
+The N5 handbook at `/minna/n5` follows all 25 lessons of the supplied Vietnamese
+Minna volume 1. It provides 141 indexed grammar topics with newly written study
+explanations/examples, a vocabulary lookup, 14 Kanji chapters, and the book's
+foundations and appendices. Nine missing grammar topics and 212 missing
+vocabulary items/expressions supplement the existing lesson UI, flashcards,
+quizzes, and Repeat. Existing vocabulary, grammar and exercise IDs are retained.
+The original printed page number accompanies each new vocabulary item.
+
+All 180 learning pages (PDF 21–200 / printed 2–181) are included as WebP images,
+including every vocabulary page, translation, dialogue, reference section,
+grammar explanation, note and appendix table. Each lesson's **Sách gốc** tab
+has the four book sections. Original wording and tables are available in these
+page images; the site does not claim a complete searchable transcription of the
+scanned book. Cover, publisher front matter, contents and the blank last page
+are not reproduced in the study viewer. Assets total approximately 20 MiB and
+load on demand rather than pre-caching the whole book.
+
+`src/data/minna-book.ts` is the book/topic/page index and vocabulary supplement;
+`src/lib/minna/book.ts` merges the supplements without altering source IDs.
+`scripts/import-minna-book.py <source.pdf>` regenerates book assets with Poppler
+and Pillow. `scripts/import-kanji-slides.py <slide-folder>` regenerates slide text
+and chapter imports using only the Python standard library.
+Run `npm run test:n5`, `npm run test:kanji`, and `npm run test:minna` for data
+coverage. Optional `node scripts/test-n5-browser.cjs` uses an existing Playwright
+installation (`PLAYWRIGHT_MODULE`) and installed Chrome on Windows; override
+with `PLAYWRIGHT_CHANNEL` and `MINNA_TEST_URL` as needed.
 
 The **Lưu ý học tập** handbook at `/minna/notes` is linked from Home and Minna.
 It contains five topics and 257 Japanese–Chinese–Vietnamese entries: numbers,
@@ -105,7 +134,7 @@ grammar source links, not an official Riki supplement.
 
 Open `/minna` or select **Minna** in the existing navigation. The module extends
 the Kana app with 49 lessons imported from Riki plus lesson 12 supplemented from the user-provided
-Vietnamese PDF, for 50 available lessons, 1,939 vocabulary entries, and 949
+Vietnamese PDF, for 50 available lessons, plus the N5 book supplements above, and 949
 normalized exercises. Riki still returns HTTP 500 for lesson 12; the supplemental
 entry contains vocabulary and grammar only, since the provided pages include no
 practice section. Lessons 39, 48, 49, and 50 contain grammar and practice but no

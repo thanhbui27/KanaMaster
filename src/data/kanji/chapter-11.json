@@ -1,0 +1,567 @@
+[
+  {
+    "id": "ch11-01",
+    "chapter": 11,
+    "order": 1,
+    "kanji": "人",
+    "hanViet": "NHÂN",
+    "meaning": "con người",
+    "kunyomi": "ひと",
+    "onyomi": "ジン、ニン",
+    "mnemonicText": [
+      "Hình ảnh dáng NGƯỜI 人 đang bước đi"
+    ],
+    "introText": [
+      "Ý nghĩa: con người",
+      "KUN: ひと",
+      "ON  : ジン、ニン",
+      "Nhân",
+      "CÁCH NHỚ:",
+      "Hình ảnh dáng NGƯỜI 人 đang bước đi"
+    ],
+    "exampleText": [
+      "人",
+      "người",
+      "ひと",
+      "あの人",
+      "ベトナム人",
+      "大人",
+      "người đó",
+      "người Việt Nam",
+      "người lớn",
+      "ひと",
+      "じん",
+      "お と な",
+      "一人で",
+      "một mình",
+      "り",
+      "ひと",
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "Ý nghĩa: con người",
+      "KUN: ひと",
+      "ON  : ジン、ニン",
+      "Nhân"
+    ],
+    "source": {
+      "file": "11. Tổng hợp Kanji chương 11.pptx",
+      "slides": [
+        3,
+        4,
+        5
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "一人で",
+        "reading": "ひとりで",
+        "meaning": "Một mình",
+        "slide": 12
+      },
+      {
+        "word": "あの人",
+        "reading": "あのひと",
+        "meaning": "Người kia",
+        "slide": 13
+      },
+      {
+        "word": "大人",
+        "reading": "おとな",
+        "meaning": "Người lớn",
+        "slide": 13
+      }
+    ]
+  },
+  {
+    "id": "ch11-02",
+    "chapter": 11,
+    "order": 2,
+    "kanji": "入",
+    "hanViet": "NHẬP",
+    "meaning": "đi vào",
+    "kunyomi": "い・れる、い・る、はい・る",
+    "onyomi": "ニュウ",
+    "mnemonicText": [
+      "Hình ảnh lối",
+      "VÀO 入"
+    ],
+    "introText": [
+      "Ý nghĩa: đi vào",
+      "KUN: い・れる、い・る、",
+      "はい・る",
+      "ON  : ニュウ",
+      "Nhập",
+      "CÁCH NHỚ:",
+      "Hình ảnh lối",
+      "VÀO 入"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "入",
+      "Ý nghĩa: đi vào",
+      "Nhập",
+      "KUN: い・れる、い・る、",
+      "はい・る",
+      "ON  : ニュウ",
+      "入れます",
+      "cho vào,",
+      "bật (điện, công tắc)",
+      "い",
+      "押し入れ",
+      "入り口",
+      "tủ âm tường",
+      "cửa vào, lối vào",
+      "い",
+      "い",
+      "ぐち",
+      "お",
+      "入ります",
+      "đi vào, vào ~",
+      "はい"
+    ],
+    "source": {
+      "file": "11. Tổng hợp Kanji chương 11.pptx",
+      "slides": [
+        7,
+        8,
+        9
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "入学",
+        "reading": "にゅうがく",
+        "meaning": "Nhập học",
+        "slide": 12
+      }
+    ]
+  },
+  {
+    "id": "ch11-03",
+    "chapter": 11,
+    "order": 3,
+    "kanji": "内",
+    "hanViet": "NỘI",
+    "meaning": "bên trong",
+    "kunyomi": "うち",
+    "onyomi": "ナイ",
+    "mnemonicText": [
+      "NGƯỜI 人 đứng ở TRONG 内 BIÊN GIỚI 冂 thò cái đầu ra"
+    ],
+    "introText": [
+      "Ý nghĩa: bên trong",
+      "KUN: うち",
+      "ON  : ナイ",
+      "Nội",
+      "CÁCH NHỚ:",
+      "NGƯỜI 人 đứng ở TRONG 内 BIÊN GIỚI 冂 thò cái đầu ra",
+      "QUYNH",
+      "NHÂN"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "内",
+      "bên trong",
+      "うち",
+      "内容",
+      "nội dung",
+      "ない",
+      "よう",
+      "Ý nghĩa: bên trong",
+      "KUN: うち",
+      "ON  : ナイ",
+      "Nội"
+    ],
+    "source": {
+      "file": "11. Tổng hợp Kanji chương 11.pptx",
+      "slides": [
+        15,
+        16,
+        17
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "内容",
+        "reading": "ないよう",
+        "meaning": "Nội dung",
+        "slide": 23
+      },
+      {
+        "word": "内",
+        "reading": "うち",
+        "meaning": "Bên trong",
+        "slide": 24
+      }
+    ]
+  },
+  {
+    "id": "ch11-04",
+    "chapter": 11,
+    "order": 4,
+    "kanji": "肉",
+    "hanViet": "NHỤC",
+    "meaning": "thịt",
+    "kunyomi": "---",
+    "onyomi": "ニク",
+    "mnemonicText": [
+      "Hình ảnh thớ",
+      "THỊT 肉",
+      "có nhiều đường vân"
+    ],
+    "introText": [
+      "Ý nghĩa: thịt",
+      "KUN: ---",
+      "ON  : ニク",
+      "Nhục",
+      "CÁCH NHỚ:",
+      "Hình ảnh thớ",
+      "THỊT 肉",
+      "có nhiều đường vân"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "肉",
+      "Ý nghĩa: thịt",
+      "KUN: ---",
+      "ON  : ニク",
+      "Nhục",
+      "肉",
+      "thịt",
+      "にく",
+      "豚肉",
+      "とり肉",
+      "牛肉",
+      "thịt lợn",
+      "thịt gà",
+      "thịt bò",
+      "にく",
+      "にく",
+      "にく",
+      "ぎゅう",
+      "ぶた"
+    ],
+    "source": {
+      "file": "11. Tổng hợp Kanji chương 11.pptx",
+      "slides": [
+        18,
+        19,
+        20
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "肉",
+        "reading": "にく",
+        "meaning": "Thịt",
+        "slide": 22
+      },
+      {
+        "word": "とり肉",
+        "reading": "とりにく",
+        "meaning": "Thịt gà",
+        "slide": 25
+      },
+      {
+        "word": "牛肉",
+        "reading": "ぎゅうにく",
+        "meaning": "Thịt bò",
+        "slide": 26
+      }
+    ]
+  },
+  {
+    "id": "ch11-05",
+    "chapter": 11,
+    "order": 5,
+    "kanji": "山",
+    "hanViet": "SƠN",
+    "meaning": "núi",
+    "kunyomi": "やま",
+    "onyomi": "サン",
+    "mnemonicText": [
+      "Hình ảnh những ngọn núi"
+    ],
+    "introText": [
+      "Ý nghĩa: núi",
+      "KUN: やま",
+      "ON  : サン",
+      "Sơn",
+      "CÁCH NHỚ:",
+      "Hình ảnh những ngọn núi"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "山",
+      "núi",
+      "やま",
+      "富士山",
+      "núi Phú Sĩ",
+      "さん",
+      "ふ     じ",
+      "Ý nghĩa: núi",
+      "KUN: やま",
+      "ON  : サン",
+      "Sơn"
+    ],
+    "source": {
+      "file": "11. Tổng hợp Kanji chương 11.pptx",
+      "slides": [
+        29,
+        30,
+        31
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch11-06",
+    "chapter": 11,
+    "order": 6,
+    "kanji": "出",
+    "hanViet": "XUẤT",
+    "meaning": "đi ra, xuất ra",
+    "kunyomi": "で・る、だ・す",
+    "onyomi": "シュツ、スイ",
+    "mnemonicText": [
+      "NÚI 山 chồng lên",
+      "NÚI 山, cao quá",
+      "không biết LỐI RA 出"
+    ],
+    "introText": [
+      "Ý nghĩa: đi ra, xuất ra",
+      "KUN: で・る、だ・す",
+      "ON  : シュツ、スイ",
+      "Xuất",
+      "CÁCH NHỚ:",
+      "NÚI 山 chồng lên",
+      "NÚI 山, cao quá",
+      "không biết LỐI RA 出"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "出",
+      "出ます",
+      "xuất hiện, ra khỏi",
+      "で",
+      "出口",
+      "お出かけ",
+      "出発します",
+      "cửa ra",
+      "ra ngoài",
+      "xuất phát",
+      "で",
+      "で",
+      "しゅっ",
+      "ぱつ",
+      "ぐち",
+      "Ý nghĩa: đi ra, xuất ra",
+      "KUN: で・る、だ・す",
+      "ON  :シュツ、スイ",
+      "Xuất",
+      "出張します",
+      "đi công tác",
+      "しゅっ",
+      "ちょう"
+    ],
+    "source": {
+      "file": "11. Tổng hợp Kanji chương 11.pptx",
+      "slides": [
+        32,
+        33,
+        34
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch11-07",
+    "chapter": 11,
+    "order": 7,
+    "kanji": "言",
+    "hanViet": "NGÔN",
+    "meaning": "ngôn từ, lời nói",
+    "kunyomi": "い・う、こと",
+    "onyomi": "ゲン、ゴン",
+    "mnemonicText": [],
+    "introText": [
+      "Ý nghĩa: ngôn từ, lời nói",
+      "KUN: い・う、こと",
+      "ON  : ゲン、ゴン",
+      "Ngôn",
+      "CÁCH NHỚ:"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "言います",
+      "nói",
+      "い",
+      "言い伝え",
+      "sự truyền miệng",
+      "い",
+      "Ý nghĩa: ngôn từ, lời nói",
+      "KUN: い・う、こと",
+      "ON  : ゲン、ゴン",
+      "Ngôn",
+      "言",
+      "つた"
+    ],
+    "source": {
+      "file": "11. Tổng hợp Kanji chương 11.pptx",
+      "slides": [
+        39,
+        40,
+        41
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch11-08",
+    "chapter": 11,
+    "order": 8,
+    "kanji": "話",
+    "hanViet": "THOẠI",
+    "meaning": "nói chuyện, câu chuyện",
+    "kunyomi": "はなし、はな・す",
+    "onyomi": "ワ",
+    "mnemonicText": [
+      "Khi NÓI 言 ra lời cần phải có LƯỠI 舌 để NÓI CHUYỆN 話"
+    ],
+    "introText": [
+      "Ý nghĩa: nói chuyện,",
+      "câu chuyện",
+      "KUN: はなし、はな・す",
+      "ON  : ワ",
+      "Thoại",
+      "CÁCH NHỚ:",
+      "Khi NÓI 言 ra lời cần phải có LƯỠI 舌 để NÓI CHUYỆN 話",
+      "THIỆT",
+      "(lưỡi)"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "話",
+      "話します",
+      "nói chuyện",
+      "はな",
+      "お世話に",
+      "なります",
+      "電話",
+      "会話",
+      "mong nhận được sự quan tâm giúp đỡ",
+      "điện thoại",
+      "hội thoại",
+      "わ",
+      "わ",
+      "わ",
+      "かい",
+      "せ",
+      "Ý nghĩa: nói chuyện,",
+      "câu chuyện",
+      "KUN: はなし、はな・す",
+      "ON  : ワ",
+      "Thoại",
+      "でん"
+    ],
+    "source": {
+      "file": "11. Tổng hợp Kanji chương 11.pptx",
+      "slides": [
+        42,
+        43,
+        44
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "電話",
+        "reading": "でんわ",
+        "meaning": "Điện thoại",
+        "slide": 49
+      },
+      {
+        "word": "会話",
+        "reading": "かいわ",
+        "meaning": "Hội thoại",
+        "slide": 50
+      }
+    ]
+  },
+  {
+    "id": "ch11-09",
+    "chapter": 11,
+    "order": 9,
+    "kanji": "語",
+    "hanViet": "NGỮ",
+    "meaning": "ngôn ngữ, từ ngữ",
+    "kunyomi": "かた・る、かた・らう",
+    "onyomi": "ゴ",
+    "mnemonicText": [
+      "Một người NÓI 言 được NĂM 五",
+      "NGÔN NGỮ 語"
+    ],
+    "introText": [
+      "Ý nghĩa: ngôn ngữ,",
+      "từ ngữ",
+      "KUN: かた・る、かた・らう",
+      "ON  : ゴ",
+      "Ngữ",
+      "CÁCH NHỚ:",
+      "Một người NÓI 言 được NĂM 五",
+      "NGÔN NGỮ 語",
+      "NGŨ",
+      "KHẨU"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "英語",
+      "tiếng Anh",
+      "ご",
+      "日本語",
+      "tiếng Nhật",
+      "ご",
+      "語",
+      "Ý nghĩa: ngôn ngữ,",
+      "từ ngữ",
+      "KUN: かた・る、かた・らう",
+      "ON  : ゴ",
+      "Ngữ",
+      "えい",
+      "に  ほん",
+      "何語",
+      "ngôn ngữ gì?",
+      "ご",
+      "なに"
+    ],
+    "source": {
+      "file": "11. Tổng hợp Kanji chương 11.pptx",
+      "slides": [
+        45,
+        46,
+        47
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "何語",
+        "reading": "なにご",
+        "meaning": "Ngôn ngữ gì",
+        "slide": 50
+      },
+      {
+        "word": "日本語",
+        "reading": "にほんご",
+        "meaning": "Tiếng Nhật",
+        "slide": 50
+      }
+    ]
+  }
+]

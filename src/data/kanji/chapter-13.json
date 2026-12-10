@@ -1,0 +1,653 @@
+[
+  {
+    "id": "ch13-01",
+    "chapter": 13,
+    "order": 1,
+    "kanji": "北",
+    "hanViet": "BẮC",
+    "meaning": "hướng bắc",
+    "kunyomi": "きた",
+    "onyomi": "ホク",
+    "mnemonicText": [
+      "2 người ngồi tựa lưng nhau ở phía BẮC 北 lạnh giá"
+    ],
+    "introText": [
+      "Ý nghĩa: hướng bắc",
+      "KUN: きた",
+      "ON  : ホク",
+      "Bắc",
+      "CÁCH NHỚ:",
+      "2 người ngồi tựa lưng nhau ở phía BẮC 北 lạnh giá",
+      "CHỦY"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "北",
+      "hướng Bắc",
+      "きた",
+      "北",
+      "Ý nghĩa: hướng bắc",
+      "KUN: きた",
+      "ON  : ホク",
+      "Bắc"
+    ],
+    "source": {
+      "file": "13. Tổng hợp Kanji chương 13.pptx",
+      "slides": [
+        3,
+        4,
+        5
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "南北",
+        "reading": "なんぼく",
+        "meaning": "Bắc Nam",
+        "slide": 50
+      }
+    ]
+  },
+  {
+    "id": "ch13-02",
+    "chapter": 13,
+    "order": 2,
+    "kanji": "花",
+    "hanViet": "HOA",
+    "meaning": "bông hoa",
+    "kunyomi": "はな",
+    "onyomi": "カ",
+    "mnemonicText": [
+      "CÂY CỎ 艹",
+      "THAY ĐỔI 化",
+      "từng ngày để nở ra",
+      "HOA 花"
+    ],
+    "introText": [
+      "Ý nghĩa: bông hoa",
+      "KUN: はな",
+      "ON  : カ",
+      "Hoa",
+      "CÁCH NHỚ:",
+      "CÂY CỎ 艹",
+      "THAY ĐỔI 化",
+      "từng ngày để nở ra",
+      "HOA 花",
+      "THẢO",
+      "HÓA"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "花",
+      "hoa",
+      "はな",
+      "花見",
+      "ngắm hoa",
+      "はな",
+      "み",
+      "花",
+      "生け花",
+      "nghệ thuật cắm hoa",
+      "ばな",
+      "い",
+      "Ý nghĩa: bông hoa",
+      "KUN: はな",
+      "ON  : カ",
+      "Hoa",
+      "花火",
+      "pháo hoa",
+      "はな",
+      "び"
+    ],
+    "source": {
+      "file": "13. Tổng hợp Kanji chương 13.pptx",
+      "slides": [
+        6,
+        7,
+        8
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch13-03",
+    "chapter": 13,
+    "order": 3,
+    "kanji": "茶",
+    "hanViet": "TRÀ",
+    "meaning": "chè, trà",
+    "kunyomi": "---",
+    "onyomi": "チャ、サ",
+    "mnemonicText": [
+      "NGƯỜI 人 đi hái những BÚP  艹",
+      "TRÀ 茶 ở trên",
+      "CÂY 木"
+    ],
+    "introText": [
+      "Ý nghĩa: chè, trà",
+      "KUN: ---",
+      "ON  : チャ、サ",
+      "Trà",
+      "CÁCH NHỚ:",
+      "NGƯỜI 人 đi hái những BÚP  艹",
+      "TRÀ 茶 ở trên",
+      "CÂY 木",
+      "THẢO",
+      "NHÂN",
+      "MỘC"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "お茶",
+      "trà",
+      "ちゃ",
+      "紅茶",
+      "hồng trà",
+      "ちゃ",
+      "こう",
+      "茶",
+      "喫茶店",
+      "quán giải khát",
+      "さ",
+      "てん",
+      "Ý nghĩa: chè, trà",
+      "KUN: ---",
+      "ON  : チャ、サ",
+      "Trà",
+      "きっ"
+    ],
+    "source": {
+      "file": "13. Tổng hợp Kanji chương 13.pptx",
+      "slides": [
+        9,
+        10,
+        11
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch13-04",
+    "chapter": 13,
+    "order": 4,
+    "kanji": "草",
+    "hanViet": "THẢO",
+    "meaning": "cây cỏ",
+    "kunyomi": "くさ",
+    "onyomi": "ソウ",
+    "mnemonicText": [
+      "Buổi SỚM 早 đi ra vườn cắt CỎ 草"
+    ],
+    "introText": [
+      "Ý nghĩa: cây cỏ",
+      "KUN: くさ",
+      "ON  : ソウ",
+      "Thảo",
+      "CÁCH NHỚ:",
+      "Buổi SỚM 早 đi ra vườn cắt CỎ 草",
+      "THẢO",
+      "TẢO"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "草",
+      "cỏ",
+      "くさ",
+      "草",
+      "Ý nghĩa: cây cỏ",
+      "KUN: くさ",
+      "ON  : ソウ",
+      "Thảo"
+    ],
+    "source": {
+      "file": "13. Tổng hợp Kanji chương 13.pptx",
+      "slides": [
+        12,
+        13,
+        14
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch13-05",
+    "chapter": 13,
+    "order": 5,
+    "kanji": "界",
+    "hanViet": "GIỚI",
+    "meaning": "giới hạn, thế giới",
+    "kunyomi": "---",
+    "onyomi": "カイ",
+    "mnemonicText": [
+      "1 người đứng canh giữ 介 ĐỒNG RUỘNG 田 để",
+      "bảo vệ RANH GIỚI 界",
+      "của người đấy."
+    ],
+    "introText": [
+      "Ý nghĩa: giới hạn,",
+      "thế giới",
+      "KUN: ---",
+      "ON  : カイ",
+      "Giới",
+      "CÁCH NHỚ:",
+      "1 người đứng canh giữ 介 ĐỒNG RUỘNG 田 để",
+      "bảo vệ RANH GIỚI 界",
+      "của người đấy.",
+      "ĐIỀN",
+      "GIỚI"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "世界",
+      "thế giới",
+      "かい",
+      "世界中",
+      "trên khắp thế giới",
+      "かい",
+      "界",
+      "じゅう",
+      "Ý nghĩa: giới hạn,",
+      "thế giới",
+      "KUN: ---",
+      "ON  : カイ",
+      "Giới",
+      "せ",
+      "せ"
+    ],
+    "source": {
+      "file": "13. Tổng hợp Kanji chương 13.pptx",
+      "slides": [
+        20,
+        21,
+        22
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "世界",
+        "reading": "せかい",
+        "meaning": "Thế giới",
+        "slide": 49
+      }
+    ]
+  },
+  {
+    "id": "ch13-06",
+    "chapter": 13,
+    "order": 6,
+    "kanji": "東",
+    "hanViet": "ĐÔNG",
+    "meaning": "hướng đông",
+    "kunyomi": "ひがし",
+    "onyomi": "トウ",
+    "mnemonicText": [
+      "Buổi sáng ở PHÍA ĐÔNG 東 MẶT TRỜI 日 mọc lên",
+      "sau cái  CÂY 木"
+    ],
+    "introText": [
+      "Ý nghĩa: hướng đông",
+      "KUN: ひがし",
+      "ON  : トウ",
+      "Đông",
+      "CÁCH NHỚ:",
+      "Buổi sáng ở PHÍA ĐÔNG 東 MẶT TRỜI 日 mọc lên",
+      "sau cái  CÂY 木",
+      "NHẬT",
+      "MỘC"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "東",
+      "hướng đông",
+      "ひがし",
+      "東京",
+      "とう",
+      "東",
+      "きょう",
+      "Ý nghĩa: hướng đông",
+      "KUN: ひがし",
+      "ON  : トウ",
+      "Đông",
+      "Tokyo"
+    ],
+    "source": {
+      "file": "13. Tổng hợp Kanji chương 13.pptx",
+      "slides": [
+        23,
+        24,
+        25
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "東京",
+        "reading": "とうきょう",
+        "meaning": "Tokyo",
+        "slide": 50
+      }
+    ]
+  },
+  {
+    "id": "ch13-07",
+    "chapter": 13,
+    "order": 7,
+    "kanji": "画",
+    "hanViet": "HỌA/ HOẠCH",
+    "meaning": "tranh vẽ, hội họa",
+    "kunyomi": "---",
+    "onyomi": "ガ、カク",
+    "mnemonicText": [],
+    "introText": [
+      "Ý nghĩa: tranh vẽ,",
+      "hội họa",
+      "KUN: ---",
+      "ON  : ガ、カク",
+      "Họa/ Hoạch",
+      "CÁCH NHỚ:"
+    ],
+    "exampleText": [
+      "映画",
+      "phim (ảnh)",
+      "が",
+      "えい",
+      "Ý nghĩa: tranh vẽ,",
+      "hội họa",
+      "KUN: ---",
+      "ON  : ガ、カク",
+      "Họa/ Hoạch",
+      "画"
+    ],
+    "source": {
+      "file": "13. Tổng hợp Kanji chương 13.pptx",
+      "slides": [
+        26,
+        27,
+        28
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "映画",
+        "reading": "えいが",
+        "meaning": "Phim (ảnh)",
+        "slide": 49
+      }
+    ]
+  },
+  {
+    "id": "ch13-08",
+    "chapter": 13,
+    "order": 8,
+    "kanji": "西",
+    "hanViet": "TÂY",
+    "meaning": "hướng tây",
+    "kunyomi": "にし",
+    "onyomi": "セイ、サイ",
+    "mnemonicText": [
+      "HƯỚNG TÂY 西 nóng nên khung cửa sổ 四 làm",
+      "rèm cao hơn π"
+    ],
+    "introText": [
+      "Ý nghĩa: hướng tây",
+      "KUN: にし",
+      "ON  : セイ、サイ",
+      "Tây",
+      "CÁCH NHỚ:",
+      "HƯỚNG TÂY 西 nóng nên khung cửa sổ 四 làm",
+      "rèm cao hơn π",
+      "TỨ"
+    ],
+    "exampleText": [
+      "西",
+      "hướng Tây",
+      "にし",
+      "西",
+      "Ý nghĩa: hướng tây",
+      "KUN: にし",
+      "ON  : セイ、サイ",
+      "Tây"
+    ],
+    "source": {
+      "file": "13. Tổng hợp Kanji chương 13.pptx",
+      "slides": [
+        31,
+        32,
+        33
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "西洋",
+        "reading": "せいよう",
+        "meaning": "Phương Tây",
+        "slide": 49
+      }
+    ]
+  },
+  {
+    "id": "ch13-09",
+    "chapter": 13,
+    "order": 9,
+    "kanji": "酒",
+    "hanViet": "TỬU",
+    "meaning": "rượu",
+    "kunyomi": "さけ、さか",
+    "onyomi": "シュ",
+    "mnemonicText": [
+      "Chai 酉 RƯỢU 酒",
+      "còn một ít NƯỚC 氵"
+    ],
+    "introText": [
+      "Ý nghĩa: rượu",
+      "KUN: さけ、さか",
+      "ON  : シュ",
+      "Tửu",
+      "CÁCH NHỚ:",
+      "Chai 酉 RƯỢU 酒",
+      "còn một ít NƯỚC 氵",
+      "THỦY"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "お酒",
+      "rượu",
+      "さけ",
+      "梅酒",
+      "しゅ",
+      "酒",
+      "うめ",
+      "rượu mơ",
+      "Ý nghĩa: rượu",
+      "KUN: さけ、さか",
+      "ON  : シュ",
+      "Tửu"
+    ],
+    "source": {
+      "file": "13. Tổng hợp Kanji chương 13.pptx",
+      "slides": [
+        34,
+        35,
+        36
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "お酒",
+        "reading": "おさけ",
+        "meaning": "Rượu",
+        "slide": 49
+      }
+    ]
+  },
+  {
+    "id": "ch13-10",
+    "chapter": 13,
+    "order": 10,
+    "kanji": "書",
+    "hanViet": "THƯ",
+    "meaning": "viết",
+    "kunyomi": "か・く",
+    "onyomi": "ショ",
+    "mnemonicText": [
+      "Cầm CÂY BÚT 聿,",
+      "VIẾT 書 NHẬT日kí"
+    ],
+    "introText": [
+      "Ý nghĩa: viết",
+      "KUN: か・く",
+      "ON  : ショ",
+      "Thư",
+      "CÁCH NHỚ:",
+      "Cầm CÂY BÚT 聿,",
+      "VIẾT 書 NHẬT日kí",
+      "DUẬT",
+      "NHẬT",
+      "書"
+    ],
+    "exampleText": [
+      "書きます",
+      "viết",
+      "か",
+      "辞書",
+      "しょ",
+      "じ",
+      "từ điển",
+      "Ý nghĩa: viết",
+      "KUN: か・く",
+      "ON  : ショ",
+      "Thư",
+      "書",
+      "図書館",
+      "しょ",
+      "と",
+      "thư viện",
+      "説明書",
+      "しょ",
+      "せつ めい",
+      "sách hướng dẫn",
+      "かん"
+    ],
+    "source": {
+      "file": "13. Tổng hợp Kanji chương 13.pptx",
+      "slides": [
+        39,
+        40,
+        41
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "書きます",
+        "reading": "かきます",
+        "meaning": "Viết",
+        "slide": 50
+      }
+    ]
+  },
+  {
+    "id": "ch13-11",
+    "chapter": 13,
+    "order": 11,
+    "kanji": "川",
+    "hanViet": "XUYÊN",
+    "meaning": "dòng sông",
+    "kunyomi": "かわ",
+    "onyomi": "セン",
+    "mnemonicText": [
+      "Hình ảnh 3 dòng nước chảy ở SÔNG  川"
+    ],
+    "introText": [
+      "KUN: かわ",
+      "ON  : セン",
+      "Xuyên",
+      "CÁCH NHỚ:",
+      "Hình ảnh 3 dòng nước chảy ở SÔNG  川",
+      "川",
+      "Ý nghĩa: dòng sông"
+    ],
+    "exampleText": [
+      "KUN: かわ",
+      "ON  : セン",
+      "Xuyên",
+      "川",
+      "Ý nghĩa: dòng sông",
+      "川",
+      "sông",
+      "かわ"
+    ],
+    "source": {
+      "file": "13. Tổng hợp Kanji chương 13.pptx",
+      "slides": [
+        42,
+        43,
+        44
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch13-12",
+    "chapter": 13,
+    "order": 12,
+    "kanji": "南",
+    "hanViet": "NAM",
+    "meaning": "phía nam",
+    "kunyomi": "みなみ",
+    "onyomi": "ナン、ナ",
+    "mnemonicText": [
+      "Cây nhỏ bên trong",
+      "chòi đón gió từ",
+      "HƯỚNG NAM 南",
+      "để phát triển"
+    ],
+    "introText": [
+      "Ý nghĩa: phía nam",
+      "KUN: みなみ",
+      "ON  : ナン、ナ",
+      "Nam",
+      "CÁCH NHỚ:",
+      "Cây nhỏ bên trong",
+      "chòi đón gió từ",
+      "HƯỚNG NAM 南",
+      "để phát triển",
+      "南"
+    ],
+    "exampleText": [
+      "Ý nghĩa: phía nam",
+      "KUN: みなみ",
+      "ON  : ナン、ナ",
+      "Nam",
+      "南",
+      "南",
+      "hướng Nam",
+      "みなみ",
+      "南北",
+      "なん",
+      "ぼく",
+      "Bắc Nam"
+    ],
+    "source": {
+      "file": "13. Tổng hợp Kanji chương 13.pptx",
+      "slides": [
+        45,
+        46,
+        47
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "南北",
+        "reading": "なんぼく",
+        "meaning": "Bắc Nam",
+        "slide": 50
+      }
+    ]
+  }
+]

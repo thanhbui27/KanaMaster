@@ -48,7 +48,15 @@
         4,
         5
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "今日",
+        "reading": "きょう",
+        "meaning": "Hôm nay",
+        "slide": 13
+      }
+    ]
   },
   {
     "id": "ch07-02",
@@ -99,7 +107,27 @@
         7,
         8
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "会社",
+        "reading": "かいしゃ",
+        "meaning": "Công ty",
+        "slide": 14
+      },
+      {
+        "word": "会議",
+        "reading": "かいぎ",
+        "meaning": "Cuộc họp",
+        "slide": 16
+      },
+      {
+        "word": "会います",
+        "reading": "あいます",
+        "meaning": "gặp",
+        "slide": 17
+      }
+    ]
   },
   {
     "id": "ch07-03",
@@ -151,7 +179,15 @@
         10,
         11
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "合います",
+        "reading": "あいます",
+        "meaning": "Hợp, khớp",
+        "slide": 15
+      }
+    ]
   },
   {
     "id": "ch07-04",
@@ -198,7 +234,8 @@
         21,
         22
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch07-05",
@@ -253,7 +290,8 @@
         24,
         25
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch07-06",
@@ -293,7 +331,8 @@
         27,
         28
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch07-07",
@@ -343,7 +382,21 @@
         34,
         35
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "牛肉",
+        "reading": "ぎゅうにく",
+        "meaning": "Thịt bò",
+        "slide": 41
+      },
+      {
+        "word": "牛乳",
+        "reading": "ぎゅうにゅう",
+        "meaning": "Sữa bò",
+        "slide": 42
+      }
+    ]
   },
   {
     "id": "ch07-08",
@@ -395,7 +448,27 @@
         37,
         38
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "食べ物",
+        "reading": "たべもの",
+        "meaning": "Đồ ăn",
+        "slide": 41
+      },
+      {
+        "word": "着物",
+        "reading": "きもの",
+        "meaning": "Kimono",
+        "slide": 42
+      },
+      {
+        "word": "果物",
+        "reading": "くだもの",
+        "meaning": "Trái cây",
+        "slide": 42
+      }
+    ]
   },
   {
     "id": "ch07-09",
@@ -444,7 +517,21 @@
         46,
         47
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "午前",
+        "reading": "ごぜん",
+        "meaning": "Ban ngày",
+        "slide": 58
+      },
+      {
+        "word": "午後",
+        "reading": "ごご",
+        "meaning": "Chiều tối (sau 12h trưa)",
+        "slide": 61
+      }
+    ]
   },
   {
     "id": "ch07-10",
@@ -501,7 +588,8 @@
         49,
         50
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch07-11",
@@ -561,7 +649,15 @@
         52,
         53
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "学生",
+        "reading": "がくせい",
+        "meaning": "Sinh viên",
+        "slide": 59
+      }
+    ]
   },
   {
     "id": "ch07-12",
@@ -620,7 +716,21 @@
         55,
         56
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "空気",
+        "reading": "くうき",
+        "meaning": "Không khí",
+        "slide": 60
+      },
+      {
+        "word": "天気",
+        "reading": "てんき",
+        "meaning": "Thời tiết",
+        "slide": 62
+      }
+    ]
   },
   {
     "id": "ch07-13",
@@ -678,7 +788,8 @@
         66,
         67
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch07-14",
@@ -723,7 +834,8 @@
         69,
         70
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch07-15",
@@ -783,6 +895,14 @@
         72,
         73
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "学生",
+        "reading": "がくせい",
+        "meaning": "Sinh viên",
+        "slide": 59
+      }
+    ]
   }
 ]

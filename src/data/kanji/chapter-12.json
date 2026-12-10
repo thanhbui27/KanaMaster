@@ -1,0 +1,561 @@
+[
+  {
+    "id": "ch12-01",
+    "chapter": 12,
+    "order": 1,
+    "kanji": "田",
+    "hanViet": "ĐIỀN",
+    "meaning": "ruộng",
+    "kunyomi": "た",
+    "onyomi": "デン",
+    "mnemonicText": [
+      "Hình ảnh",
+      "thửa ruộng"
+    ],
+    "introText": [
+      "Ý nghĩa: ruộng",
+      "KUN: た",
+      "ON  : デン",
+      "Điền",
+      "CÁCH NHỚ:",
+      "Hình ảnh",
+      "thửa ruộng"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "田んぼ",
+      "ruộng (lúa)",
+      "た",
+      "田中",
+      "(tên người) Tanaka",
+      "た",
+      "なか",
+      "Ý nghĩa: ruộng",
+      "KUN: た",
+      "ON  : デン",
+      "Điền",
+      "田"
+    ],
+    "source": {
+      "file": "12. Tổng hợp Kanji chương 12.pptx",
+      "slides": [
+        3,
+        4,
+        5
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "田んぼ",
+        "reading": "たんぼ",
+        "meaning": "Ruộng (lúa)",
+        "slide": 19
+      },
+      {
+        "word": "田中",
+        "reading": "たなか",
+        "meaning": "Tanaka (tên người)",
+        "slide": 20
+      }
+    ]
+  },
+  {
+    "id": "ch12-02",
+    "chapter": 12,
+    "order": 2,
+    "kanji": "男",
+    "hanViet": "NAM",
+    "meaning": "đàn ông",
+    "kunyomi": "おとこ",
+    "onyomi": "ダン、ナン",
+    "mnemonicText": [
+      "Người có SỨC LỰC 力 làm RUỘNG 田 là người ĐÀN ÔNG男"
+    ],
+    "introText": [
+      "Ý nghĩa: đàn ông",
+      "KUN: おとこ",
+      "ON  : ダン、ナン",
+      "Nam",
+      "CÁCH NHỚ:",
+      "Người có SỨC LỰC 力 làm RUỘNG 田 là người ĐÀN ÔNG男",
+      "LỰC"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "男の子",
+      "cậu bé",
+      "おとこ",
+      "男の人",
+      "người đàn ông",
+      "おとこ",
+      "ひと",
+      "男",
+      "Ý nghĩa: đàn ông",
+      "KUN: おとこ",
+      "ON  : ダン、ナン",
+      "Nam",
+      "男性",
+      "đàn ông, nam giới",
+      "だん",
+      "せい",
+      "こ"
+    ],
+    "source": {
+      "file": "12. Tổng hợp Kanji chương 12.pptx",
+      "slides": [
+        6,
+        7,
+        8
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "男の子",
+        "reading": "おとこのこ",
+        "meaning": "Cậu bé",
+        "slide": 16
+      }
+    ]
+  },
+  {
+    "id": "ch12-03",
+    "chapter": 12,
+    "order": 3,
+    "kanji": "町",
+    "hanViet": "ĐINH",
+    "meaning": "thành phố",
+    "kunyomi": "まち",
+    "onyomi": "チョウ",
+    "mnemonicText": [
+      "THÀNH PHỐ 町 được phân chia thành từng khu 田 bởi những làn đường 丁"
+    ],
+    "introText": [
+      "Ý nghĩa: thành phố",
+      "KUN: まち",
+      "ON  : チョウ",
+      "Đinh",
+      "CÁCH NHỚ:",
+      "THÀNH PHỐ 町 được phân chia thành từng khu 田 bởi những làn đường 丁",
+      "ĐINH"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "町",
+      "thành phố",
+      "まち",
+      "町",
+      "Ý nghĩa: thành phố",
+      "KUN: まち",
+      "ON  :チョウ",
+      "Đinh"
+    ],
+    "source": {
+      "file": "12. Tổng hợp Kanji chương 12.pptx",
+      "slides": [
+        9,
+        10,
+        11
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "町",
+        "reading": "まち",
+        "meaning": "Thành phố",
+        "slide": 17
+      }
+    ]
+  },
+  {
+    "id": "ch12-04",
+    "chapter": 12,
+    "order": 4,
+    "kanji": "魚",
+    "hanViet": "NGƯ",
+    "meaning": "con cá",
+    "kunyomi": "さかな、うお",
+    "onyomi": "ギョ",
+    "mnemonicText": [
+      "Hình ảnh con cá"
+    ],
+    "introText": [
+      "Ý nghĩa: con cá",
+      "KUN: さかな、うお",
+      "ON  : ギョ",
+      "Ngư",
+      "CÁCH NHỚ:",
+      "Hình ảnh con cá"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "魚",
+      "cá",
+      "さかな",
+      "魚",
+      "Ý nghĩa: con cá",
+      "KUN: さかな、うお",
+      "ON  : ギョ",
+      "Ngư"
+    ],
+    "source": {
+      "file": "12. Tổng hợp Kanji chương 12.pptx",
+      "slides": [
+        12,
+        13,
+        14
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "魚",
+        "reading": "さかな",
+        "meaning": "Cá",
+        "slide": 18
+      }
+    ]
+  },
+  {
+    "id": "ch12-05",
+    "chapter": 12,
+    "order": 5,
+    "kanji": "女",
+    "hanViet": "NỮ",
+    "meaning": "người con gái",
+    "kunyomi": "おんな、め",
+    "onyomi": "ジョ、ニョ、ニョウ",
+    "mnemonicText": [
+      "Người phụ nữ tên là く　ノ　一",
+      "ku no ichi"
+    ],
+    "introText": [
+      "Ý nghĩa: người con gái",
+      "KUN: おんな、め",
+      "ON  : ジョ、ニョ、ニョウ",
+      "Nữ",
+      "CÁCH NHỚ:",
+      "Người phụ nữ tên là く　ノ　一",
+      "ku no ichi"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "女の子",
+      "bé gái",
+      "おんな",
+      "女の人",
+      "cô gái",
+      "おんな",
+      "ひと",
+      "女",
+      "彼女",
+      "cô ấy, bạn gái",
+      "じょ",
+      "かの",
+      "こ",
+      "Ý nghĩa: người con gái",
+      "KUN: おんな、め",
+      "ON  : ジョ、ニョ、ニョウ",
+      "Nữ",
+      "女性",
+      "nữ giới, phụ nữ",
+      "じょ",
+      "せい"
+    ],
+    "source": {
+      "file": "12. Tổng hợp Kanji chương 12.pptx",
+      "slides": [
+        22,
+        23,
+        24
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch12-06",
+    "chapter": 12,
+    "order": 6,
+    "kanji": "好",
+    "hanViet": "HẢO",
+    "meaning": "thích",
+    "kunyomi": "す・く、この・む",
+    "onyomi": "コウ",
+    "mnemonicText": [
+      "Phụ nữ thì rất thích trẻ con"
+    ],
+    "introText": [
+      "Ý nghĩa: thích",
+      "KUN: す・く、この・む",
+      "ON  : コウ",
+      "Hảo",
+      "CÁCH NHỚ:",
+      "Phụ nữ thì rất thích trẻ con",
+      "TỬ"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "好きな",
+      "thích",
+      "す",
+      "好",
+      "Ý nghĩa: thích",
+      "KUN: す・く、この・む",
+      "ON  : コウ",
+      "Hảo",
+      "大好きな",
+      "rất thích, yêu thích",
+      "だい",
+      "す"
+    ],
+    "source": {
+      "file": "12. Tổng hợp Kanji chương 12.pptx",
+      "slides": [
+        25,
+        26,
+        27
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch12-07",
+    "chapter": 12,
+    "order": 7,
+    "kanji": "安",
+    "hanViet": "AN",
+    "meaning": "yên bình, yên ổn",
+    "kunyomi": "やす・い",
+    "onyomi": "アン",
+    "mnemonicText": [
+      "Dưới MÁI NHÀ 宀",
+      "có người PHỤ NỮ 女",
+      "thì gia đình được",
+      "YÊN BÌNH 安"
+    ],
+    "introText": [
+      "Ý nghĩa: yên bình, yên ổn",
+      "KUN: やす・い",
+      "ON  : アン",
+      "An",
+      "CÁCH NHỚ:",
+      "Dưới MÁI NHÀ 宀",
+      "có người PHỤ NỮ 女",
+      "thì gia đình được",
+      "YÊN BÌNH 安",
+      "MIÊN"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "安い",
+      "rẻ",
+      "やす",
+      "安心します",
+      "yên tâm",
+      "あん",
+      "しん",
+      "安",
+      "安全",
+      "an toàn",
+      "あん",
+      "ぜん",
+      "Ý nghĩa: yên bình, yên ổn",
+      "KUN: やす・い",
+      "ON  : アン",
+      "An"
+    ],
+    "source": {
+      "file": "12. Tổng hợp Kanji chương 12.pptx",
+      "slides": [
+        28,
+        29,
+        30
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch12-08",
+    "chapter": 12,
+    "order": 8,
+    "kanji": "士",
+    "hanViet": "SĨ",
+    "meaning": "sĩ quan, người tri thức",
+    "kunyomi": "---",
+    "onyomi": "シ",
+    "mnemonicText": [
+      "Vai áo của NGƯỜI SĨ QUAN 士 phải dài"
+    ],
+    "introText": [
+      "Ý nghĩa: sĩ quan,",
+      "người tri thức",
+      "KUN: ---",
+      "ON  : シ",
+      "Sĩ",
+      "CÁCH NHỚ:",
+      "Vai áo của NGƯỜI SĨ QUAN 士 phải dài"
+    ],
+    "exampleText": [
+      "富士山",
+      "núi Phú Sĩ",
+      "じ",
+      "Ý nghĩa: sĩ quan,",
+      "người tri thức",
+      "KUN: ---",
+      "ON  : シ",
+      "Sĩ",
+      "ふ",
+      "さん"
+    ],
+    "source": {
+      "file": "12. Tổng hợp Kanji chương 12.pptx",
+      "slides": [
+        36,
+        37,
+        38
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "富士山",
+        "reading": "ふじさん",
+        "meaning": "Núi Phú Sĩ",
+        "slide": 46
+      }
+    ]
+  },
+  {
+    "id": "ch12-09",
+    "chapter": 12,
+    "order": 9,
+    "kanji": "売",
+    "hanViet": "MẠI",
+    "meaning": "bán",
+    "kunyomi": "う・る、う・れる",
+    "onyomi": "バイ",
+    "mnemonicText": [
+      "Người bê khay hàng",
+      "đi BÁN 売",
+      "Nhân đi"
+    ],
+    "introText": [
+      "Ý nghĩa: bán",
+      "KUN: う・る、う・れる",
+      "ON  : バイ",
+      "Mại",
+      "CÁCH NHỚ:",
+      "Người bê khay hàng",
+      "đi BÁN 売",
+      "Nhân đi",
+      "Mịch"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "売り場",
+      "quầy bán hàng",
+      "う",
+      "売ります",
+      "bán",
+      "う",
+      "売",
+      "ば",
+      "Ý nghĩa: bán",
+      "KUN: う・る、う・れる",
+      "ON  : バイ",
+      "Mại",
+      "売れます",
+      "bán chạy",
+      "う"
+    ],
+    "source": {
+      "file": "12. Tổng hợp Kanji chương 12.pptx",
+      "slides": [
+        39,
+        40,
+        41
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "売ります",
+        "reading": "うります",
+        "meaning": "Bán",
+        "slide": 46
+      },
+      {
+        "word": "売り場",
+        "reading": "うりば",
+        "meaning": "Quầy bán hàng",
+        "slide": 47
+      }
+    ]
+  },
+  {
+    "id": "ch12-10",
+    "chapter": 12,
+    "order": 10,
+    "kanji": "読",
+    "hanViet": "ĐỘC",
+    "meaning": "đọc",
+    "kunyomi": "よ・む",
+    "onyomi": "ドク",
+    "mnemonicText": [
+      "ĐỌC 読 sách NÓI 言",
+      "về BÁN HÀNG 売"
+    ],
+    "introText": [
+      "Ý nghĩa: đọc",
+      "KUN: よ・む",
+      "ON  : ドク",
+      "Độc",
+      "CÁCH NHỚ:",
+      "ĐỌC 読 sách NÓI 言",
+      "về BÁN HÀNG 売",
+      "Ngôn"
+    ],
+    "exampleText": [
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "読みます",
+      "đọc",
+      "よ",
+      "読み方",
+      "cách đọc",
+      "よ",
+      "売",
+      "かた",
+      "Ý nghĩa: đọc",
+      "KUN: よ・む",
+      "ON  : ドク",
+      "Độc"
+    ],
+    "source": {
+      "file": "12. Tổng hợp Kanji chương 12.pptx",
+      "slides": [
+        42,
+        43,
+        44
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "読み方",
+        "reading": "よみかた",
+        "meaning": "Cách đọc",
+        "slide": 47
+      },
+      {
+        "word": "読みます",
+        "reading": "よみます",
+        "meaning": "Đọc",
+        "slide": 47
+      }
+    ]
+  }
+]

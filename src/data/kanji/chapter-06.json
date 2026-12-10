@@ -54,7 +54,21 @@
         4,
         5
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "金曜日",
+        "reading": "きんようび",
+        "meaning": "Thứ Sáu",
+        "slide": 13
+      },
+      {
+        "word": "現金",
+        "reading": "げんきん",
+        "meaning": "Tiền mặt",
+        "slide": 14
+      }
+    ]
   },
   {
     "id": "ch06-02",
@@ -96,7 +110,15 @@
         7,
         8
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "銀行",
+        "reading": "ぎんこう",
+        "meaning": "Ngân hàng",
+        "slide": 13
+      }
+    ]
   },
   {
     "id": "ch06-03",
@@ -141,7 +163,15 @@
         10,
         11
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "銀行",
+        "reading": "ぎんこう",
+        "meaning": "Ngân hàng",
+        "slide": 13
+      }
+    ]
   },
   {
     "id": "ch06-04",
@@ -186,7 +216,15 @@
         18,
         19
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "半年",
+        "reading": "はんとし",
+        "meaning": "Nửa năm",
+        "slide": 28
+      }
+    ]
   },
   {
     "id": "ch06-05",
@@ -225,7 +263,21 @@
         21,
         22
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "米国",
+        "reading": "べいこく",
+        "meaning": "Nước Mỹ",
+        "slide": 29
+      },
+      {
+        "word": "米",
+        "reading": "こめ",
+        "meaning": "Gạo",
+        "slide": 31
+      }
+    ]
   },
   {
     "id": "ch06-06",
@@ -283,7 +335,21 @@
         24,
         25
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "来年",
+        "reading": "らいねん",
+        "meaning": "Năm sau",
+        "slide": 27
+      },
+      {
+        "word": "将来",
+        "reading": "しょうらい",
+        "meaning": "Tương lai",
+        "slide": 30
+      }
+    ]
   },
   {
     "id": "ch06-07",
@@ -338,7 +404,8 @@
         34,
         35
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch06-08",
@@ -386,7 +453,8 @@
         37,
         38
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch06-09",
@@ -427,7 +495,8 @@
         45,
         46
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch06-10",
@@ -480,7 +549,21 @@
         48,
         49
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "食事",
+        "reading": "しょくじ",
+        "meaning": "Bữa ăn",
+        "slide": 57
+      },
+      {
+        "word": "和食",
+        "reading": "わしょく",
+        "meaning": "Đồ ăn kiểu Nhật",
+        "slide": 58
+      }
+    ]
   },
   {
     "id": "ch06-11",
@@ -525,7 +608,21 @@
         51,
         52
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "飲みます",
+        "reading": "のみます",
+        "meaning": "Uống",
+        "slide": 58
+      },
+      {
+        "word": "飲み物",
+        "reading": "のみもの",
+        "meaning": "Đồ uống",
+        "slide": 58
+      }
+    ]
   },
   {
     "id": "ch06-12",
@@ -576,6 +673,14 @@
         54,
         55
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "朝ご飯",
+        "reading": "あさごはん",
+        "meaning": "Bữa sáng",
+        "slide": 57
+      }
+    ]
   }
 ]

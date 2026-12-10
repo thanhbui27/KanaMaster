@@ -53,7 +53,27 @@
         4,
         5
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "手紙",
+        "reading": "てがみ",
+        "meaning": "Bức thư",
+        "slide": 11
+      },
+      {
+        "word": "歌手",
+        "reading": "かしゅ",
+        "meaning": "Ca sỹ",
+        "slide": 11
+      },
+      {
+        "word": "下手",
+        "reading": "へた",
+        "meaning": "Kém",
+        "slide": 12
+      }
+    ]
   },
   {
     "id": "ch08-02",
@@ -101,7 +121,21 @@
         8,
         9
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "毛糸",
+        "reading": "けいと",
+        "meaning": "Sợi len",
+        "slide": 12
+      },
+      {
+        "word": "髪の毛",
+        "reading": "かみのけ",
+        "meaning": "Tóc",
+        "slide": 12
+      }
+    ]
   },
   {
     "id": "ch08-03",
@@ -148,7 +182,21 @@
         16,
         17
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "父",
+        "reading": "ちち",
+        "meaning": "Bố (của mình)",
+        "slide": 25
+      },
+      {
+        "word": "お父さん",
+        "reading": "おとうさん",
+        "meaning": "Bố (người khác)",
+        "slide": 28
+      }
+    ]
   },
   {
     "id": "ch08-04",
@@ -200,7 +248,15 @@
         19,
         20
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "交差点",
+        "reading": "こうさてん",
+        "meaning": "Ngã tư, giao điểm",
+        "slide": 27
+      }
+    ]
   },
   {
     "id": "ch08-05",
@@ -246,7 +302,21 @@
         22,
         23
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "学校",
+        "reading": "がっこう",
+        "meaning": "Trường học",
+        "slide": 26
+      },
+      {
+        "word": "高校",
+        "reading": "こうこう",
+        "meaning": "Trường cấp 3",
+        "slide": 29
+      }
+    ]
   },
   {
     "id": "ch08-06",
@@ -297,7 +367,8 @@
         32,
         33
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch08-07",
@@ -351,7 +422,8 @@
         35,
         36
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch08-08",
@@ -401,7 +473,8 @@
         38,
         39
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch08-09",
@@ -445,7 +518,15 @@
         46,
         47
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "元気",
+        "reading": "げんき",
+        "meaning": "Khoẻ mạnh",
+        "slide": 58
+      }
+    ]
   },
   {
     "id": "ch08-10",
@@ -490,7 +571,15 @@
         49,
         50
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "兄弟",
+        "reading": "きょうだい",
+        "meaning": "Anh em",
+        "slide": 58
+      }
+    ]
   },
   {
     "id": "ch08-11",
@@ -530,7 +619,21 @@
         52,
         53
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "先生",
+        "reading": "せんせい",
+        "meaning": "Giáo viên",
+        "slide": 59
+      },
+      {
+        "word": "先日",
+        "reading": "せんじつ",
+        "meaning": "Ngày hôm trước",
+        "slide": 59
+      }
+    ]
   },
   {
     "id": "ch08-12",
@@ -570,6 +673,7 @@
         55,
         56
       ]
-    }
+    },
+    "slideExamples": []
   }
 ]

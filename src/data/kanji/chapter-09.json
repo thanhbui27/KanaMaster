@@ -1,0 +1,791 @@
+[
+  {
+    "id": "ch09-01",
+    "chapter": 9,
+    "order": 1,
+    "kanji": "立",
+    "hanViet": "LẬP",
+    "meaning": "đứng",
+    "kunyomi": "た・つ、た・てる",
+    "onyomi": "リツ",
+    "mnemonicText": [
+      "Hình ảnh NGƯỜI ĐỨNG 立"
+    ],
+    "introText": [
+      "Ý nghĩa: đứng",
+      "KUN: た・つ、た・てる",
+      "ON  : リツ",
+      "Lập",
+      "CÁCH NHỚ:",
+      "Hình ảnh NGƯỜI ĐỨNG 立",
+      "立"
+    ],
+    "exampleText": [
+      "立ちます",
+      "đứng",
+      "た",
+      "役に立ちます",
+      "立入禁止",
+      "組み立てます",
+      "giúp ích",
+      "cấm vào",
+      "xây dựng, lắp ghép",
+      "た",
+      "たち",
+      "た",
+      "やく",
+      "いりきん し",
+      "く",
+      "Ý nghĩa: đứng",
+      "KUN: た・つ、た・てる",
+      "ON  : リツ",
+      "Lập",
+      "立"
+    ],
+    "source": {
+      "file": "9. Tổng hợp Kanji chương 9.pptx",
+      "slides": [
+        3,
+        4,
+        5
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "立ちます",
+        "reading": "たちます",
+        "meaning": "Đứng",
+        "slide": 14
+      }
+    ]
+  },
+  {
+    "id": "ch09-02",
+    "chapter": 9,
+    "order": 2,
+    "kanji": "音",
+    "hanViet": "ÂM",
+    "meaning": "âm thanh",
+    "kunyomi": "おと、ね",
+    "onyomi": "オン",
+    "mnemonicText": [
+      "ĐỨNG 立 nghe",
+      "ÂM THANH音 phía",
+      "MẶT TRỜI日"
+    ],
+    "introText": [
+      "Ý nghĩa: âm thanh",
+      "KUN: おと、ね",
+      "ON  : オン",
+      "Âm",
+      "CÁCH NHỚ:",
+      "ĐỨNG 立 nghe",
+      "ÂM THANH音 phía",
+      "MẶT TRỜI日",
+      "NHẬT"
+    ],
+    "exampleText": [
+      "音",
+      "âm thanh",
+      "おと",
+      "発音",
+      "音楽家",
+      "録音します",
+      "phát âm",
+      "nhạc sĩ",
+      "ghi âm",
+      "おん",
+      "おん",
+      "おん",
+      "はつ",
+      "がく  か",
+      "ろく",
+      "音",
+      "Ý nghĩa: âm thanh",
+      "KUN: おと、ね",
+      "ON  : オン",
+      "Âm"
+    ],
+    "source": {
+      "file": "9. Tổng hợp Kanji chương 9.pptx",
+      "slides": [
+        6,
+        7,
+        8
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "音楽",
+        "reading": "おんがく",
+        "meaning": "Âm nhạc",
+        "slide": 13
+      },
+      {
+        "word": "発音",
+        "reading": "はつおん",
+        "meaning": "Phát âm",
+        "slide": 15
+      },
+      {
+        "word": "音",
+        "reading": "おと",
+        "meaning": "Âm thanh",
+        "slide": 17
+      }
+    ]
+  },
+  {
+    "id": "ch09-03",
+    "chapter": 9,
+    "order": 3,
+    "kanji": "暗",
+    "hanViet": "ÁM",
+    "meaning": "tối",
+    "kunyomi": "くら・い",
+    "onyomi": "アン",
+    "mnemonicText": [
+      "ĐỨNG 立 giữa",
+      "2 NGÀY日-日là",
+      "đêm TỐI 暗"
+    ],
+    "introText": [
+      "Ý nghĩa: tối",
+      "KUN:くら・い",
+      "ON  :アン",
+      "Ám",
+      "CÁCH NHỚ:",
+      "ĐỨNG 立 giữa",
+      "2 NGÀY日-日là",
+      "đêm TỐI 暗",
+      "NHẬT",
+      "NHẬT"
+    ],
+    "exampleText": [
+      "暗い",
+      "tối",
+      "くら",
+      "Ý nghĩa: tối",
+      "KUN:くら・い",
+      "ON  :アン",
+      "Ám",
+      "暗"
+    ],
+    "source": {
+      "file": "9. Tổng hợp Kanji chương 9.pptx",
+      "slides": [
+        9,
+        10,
+        11
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "暗い",
+        "reading": "くらい",
+        "meaning": "Tối",
+        "slide": 16
+      }
+    ]
+  },
+  {
+    "id": "ch09-04",
+    "chapter": 9,
+    "order": 4,
+    "kanji": "新",
+    "hanViet": "TÂN",
+    "meaning": "mới",
+    "kunyomi": "あたら・しい、あら・た",
+    "onyomi": "シン",
+    "mnemonicText": [
+      "Cầm RÌU斤, ĐỨNG 立 chặt  CÂY 木 để tạo ra",
+      "một thứ MỚI 新"
+    ],
+    "introText": [
+      "Ý nghĩa: mới",
+      "KUN: あたら ・しい、あら・た",
+      "ON  : シン",
+      "Tân",
+      "CÁCH NHỚ:",
+      "Cầm RÌU斤, ĐỨNG 立 chặt  CÂY 木 để tạo ra",
+      "một thứ MỚI 新",
+      "LẬP",
+      "MỘC",
+      "CÂN"
+    ],
+    "exampleText": [
+      "Ý nghĩa: mới",
+      "Tân",
+      "新",
+      "KUN: あたら ・しい、あら・た",
+      "ON  : シン",
+      "新しい",
+      "mới",
+      "あたら",
+      "新聞",
+      "新幹線",
+      "新聞社",
+      "tờ báo",
+      "tàu siêu tốc",
+      "tòa soạn báo",
+      "しん",
+      "しん",
+      "しん",
+      "ぶん",
+      "かんせん",
+      "ぶんしゃ",
+      "新年会",
+      "tiệc mừng năm mới",
+      "しん",
+      "ねんかい"
+    ],
+    "source": {
+      "file": "9. Tổng hợp Kanji chương 9.pptx",
+      "slides": [
+        19,
+        20,
+        21
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "新聞",
+        "reading": "しんぶん",
+        "meaning": "Báo, tờ báo",
+        "slide": 44
+      }
+    ]
+  },
+  {
+    "id": "ch09-05",
+    "chapter": 9,
+    "order": 5,
+    "kanji": "親",
+    "hanViet": "THÂN",
+    "meaning": "người thân (bố mẹ)",
+    "kunyomi": "おや、した・しい、した・しむ",
+    "onyomi": "シン",
+    "mnemonicText": [
+      "BỐ MẸ 親 ĐỨNG 立",
+      "cạnh  CÂY 木 NHÌN 見",
+      "đứa con đi học về"
+    ],
+    "introText": [
+      "Ý nghĩa: người thân",
+      "(bố mẹ)",
+      "KUN: おや、 した・しい、",
+      "した・しむ",
+      "ON  : シン",
+      "Thân",
+      "CÁCH NHỚ:",
+      "BỐ MẸ 親 ĐỨNG 立",
+      "cạnh  CÂY 木 NHÌN 見",
+      "đứa con đi học về",
+      "LẬP",
+      "MỘC",
+      "KIẾN"
+    ],
+    "exampleText": [
+      "親",
+      "Thân",
+      "Ý nghĩa: người thân",
+      "(bố mẹ)",
+      "KUN: おや、 した・しい、",
+      "した・しむ",
+      "ON  : シン",
+      "親",
+      "bố mẹ",
+      "おや",
+      "親しい",
+      "親切",
+      "親友",
+      "thân thiết",
+      "tốt bụng",
+      "bạn thân",
+      "した",
+      "しん",
+      "しん",
+      "せつ",
+      "ゆう",
+      "両親",
+      "bố mẹ",
+      "しん",
+      "りょう"
+    ],
+    "source": {
+      "file": "9. Tổng hợp Kanji chương 9.pptx",
+      "slides": [
+        22,
+        23,
+        24
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch09-06",
+    "chapter": 9,
+    "order": 6,
+    "kanji": "門",
+    "hanViet": "MÔN",
+    "meaning": "cánh cửa",
+    "kunyomi": "かど",
+    "onyomi": "モン",
+    "mnemonicText": [],
+    "introText": [
+      "Ý nghĩa: cánh cửa",
+      "KUN: かど",
+      "ON  : モン",
+      "Môn",
+      "CÁCH NHỚ:"
+    ],
+    "exampleText": [
+      "専門",
+      "chuyên môn",
+      "もん",
+      "入門",
+      "nhập môn",
+      "もん",
+      "にゅう",
+      "Ý nghĩa: cánh cửa",
+      "KUN: かど",
+      "ON  : モン",
+      "Môn",
+      "門",
+      "せん"
+    ],
+    "source": {
+      "file": "9. Tổng hợp Kanji chương 9.pptx",
+      "slides": [
+        30,
+        31,
+        32
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "入門",
+        "reading": "にゅうもん",
+        "meaning": "Nhập môn",
+        "slide": 43
+      }
+    ]
+  },
+  {
+    "id": "ch09-07",
+    "chapter": 9,
+    "order": 7,
+    "kanji": "間",
+    "hanViet": "GIAN",
+    "meaning": "khoảng giữa",
+    "kunyomi": "あいだ、ま",
+    "onyomi": "ケン、カン",
+    "mnemonicText": [
+      "Ở GIỮA 間 2 cánh CỔNG 門",
+      "có MẶT TRỜI日 nhổ lên"
+    ],
+    "introText": [
+      "Ý nghĩa: khoảng giữa",
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "Gian",
+      "CÁCH NHỚ:",
+      "Ở GIỮA 間 2 cánh CỔNG 門",
+      "có MẶT TRỜI日 nhổ lên",
+      "NHẬT"
+    ],
+    "exampleText": [
+      "間",
+      "間",
+      "ở giữa",
+      "あいだ",
+      "間に合います",
+      "昼間",
+      "仲間",
+      "kịp (giờ)",
+      "ban ngày",
+      "bạn bè, đồng nghiệp",
+      "ま",
+      "ま",
+      "ま",
+      "あ",
+      "ひる",
+      "なか",
+      "時間",
+      "thời gian",
+      "かん",
+      "じ",
+      "Ý nghĩa: khoảng giữa",
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "Gian"
+    ],
+    "source": {
+      "file": "9. Tổng hợp Kanji chương 9.pptx",
+      "slides": [
+        33,
+        34,
+        35
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "昼間",
+        "reading": "ひるま",
+        "meaning": "Ban ngày",
+        "slide": 44
+      },
+      {
+        "word": "時間",
+        "reading": "じかん",
+        "meaning": "Thời gian",
+        "slide": 44
+      }
+    ]
+  },
+  {
+    "id": "ch09-08",
+    "chapter": 9,
+    "order": 8,
+    "kanji": "耳",
+    "hanViet": "NHĨ",
+    "meaning": "tai",
+    "kunyomi": "みみ",
+    "onyomi": "ジ",
+    "mnemonicText": [
+      "Hình ảnh cái Tai"
+    ],
+    "introText": [
+      "Ý nghĩa: tai",
+      "KUN: みみ",
+      "ON  : ジ",
+      "Nhĩ",
+      "CÁCH NHỚ:",
+      "Hình ảnh cái Tai"
+    ],
+    "exampleText": [
+      "Ý nghĩa: tai",
+      "KUN: みみ",
+      "ON  : ジ",
+      "Nhĩ",
+      "耳",
+      "tai",
+      "みみ"
+    ],
+    "source": {
+      "file": "9. Tổng hợp Kanji chương 9.pptx",
+      "slides": [
+        36,
+        37,
+        38
+      ]
+    },
+    "slideExamples": []
+  },
+  {
+    "id": "ch09-09",
+    "chapter": 9,
+    "order": 9,
+    "kanji": "聞",
+    "hanViet": "VĂN",
+    "meaning": "nghe",
+    "kunyomi": "き・く",
+    "onyomi": "ブン",
+    "mnemonicText": [
+      "Một người đứng ngoài",
+      "cánh CỬA 門 lắng TAI 耳 NGHE 聞"
+    ],
+    "introText": [
+      "Ý nghĩa: nghe",
+      "KUN: き・く",
+      "ON  : ブン",
+      "Văn",
+      "CÁCH NHỚ:",
+      "Một người đứng ngoài",
+      "cánh CỬA 門 lắng TAI 耳 NGHE 聞",
+      "NHĨ"
+    ],
+    "exampleText": [
+      "Ý nghĩa: nghe",
+      "KUN: き・く",
+      "ON  : ブン",
+      "Văn",
+      "聞きます",
+      "nghe",
+      "き",
+      "聞こえます",
+      "新聞",
+      "nghe thấy",
+      "báo, tờ báo",
+      "き",
+      "ぶん",
+      "しん",
+      "聞"
+    ],
+    "source": {
+      "file": "9. Tổng hợp Kanji chương 9.pptx",
+      "slides": [
+        39,
+        40,
+        41
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "聞きます",
+        "reading": "ききます",
+        "meaning": "Nghe",
+        "slide": 43
+      },
+      {
+        "word": "新聞",
+        "reading": "しんぶん",
+        "meaning": "Báo, tờ báo",
+        "slide": 44
+      }
+    ]
+  },
+  {
+    "id": "ch09-10",
+    "chapter": 9,
+    "order": 10,
+    "kanji": "車",
+    "hanViet": "XA",
+    "meaning": "hình ảnh cỗ xe",
+    "kunyomi": "くるま",
+    "onyomi": "シャ",
+    "mnemonicText": [
+      "Hình ảnh cỗ xe"
+    ],
+    "introText": [
+      "Ý nghĩa: hình ảnh cỗ xe",
+      "KUN:くるま",
+      "ON  : シャ",
+      "Xa",
+      "CÁCH NHỚ:",
+      "Hình ảnh cỗ xe"
+    ],
+    "exampleText": [
+      "車",
+      "xe ô tô",
+      "くるま",
+      "電車",
+      "自動車",
+      "自転車",
+      "tàu điện",
+      "xe ô tô, xe hơi",
+      "xe đạp",
+      "しゃ",
+      "しゃ",
+      "しゃ",
+      "でん",
+      "じ  どう",
+      "じ てん",
+      "駐車場",
+      "bãi đỗ xe",
+      "しゃ",
+      "ちゅう",
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "Ý nghĩa: hình ảnh cỗ xe",
+      "KUN:くるま",
+      "ON  : シャ",
+      "Xa",
+      "じょう"
+    ],
+    "source": {
+      "file": "9. Tổng hợp Kanji chương 9.pptx",
+      "slides": [
+        47,
+        48,
+        49
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "車",
+        "reading": "くるま",
+        "meaning": "Xe ô tô",
+        "slide": 60
+      },
+      {
+        "word": "電車",
+        "reading": "でんしゃ",
+        "meaning": "Tàu điện",
+        "slide": 64
+      }
+    ]
+  },
+  {
+    "id": "ch09-11",
+    "chapter": 9,
+    "order": 11,
+    "kanji": "運",
+    "hanViet": "VẬN",
+    "meaning": "vận chuyển",
+    "kunyomi": "はこ・ぶ",
+    "onyomi": "ウン",
+    "mnemonicText": [
+      "XE 車 VẬN CHUYỂN 運",
+      "hàng phủ TẤM KHĂN 冖",
+      "lên chạy ngoài ĐƯỜNG 辶",
+      "Quai Sước"
+    ],
+    "introText": [
+      "Ý nghĩa: vận chuyển",
+      "KUN: はこ・ぶ",
+      "ON  : ウン",
+      "Vận",
+      "CÁCH NHỚ:",
+      "XE 車 VẬN CHUYỂN 運",
+      "hàng phủ TẤM KHĂN 冖",
+      "lên chạy ngoài ĐƯỜNG 辶",
+      "Quai Sước",
+      "Mịch"
+    ],
+    "exampleText": [
+      "運びます",
+      "vận chuyển",
+      "はこ",
+      "運転します",
+      "運転手",
+      "運動します",
+      "lái xe",
+      "người lái xe",
+      "vận động",
+      "うん",
+      "うん",
+      "うん",
+      "てん",
+      "てんしゅ",
+      "どう",
+      "運動会",
+      "hội thi thể thao",
+      "うん",
+      "KUN: あいだ、ま",
+      "ON  : ケン、カン",
+      "どうかい",
+      "Ý nghĩa: vận chuyển",
+      "KUN: はこ・ぶ",
+      "ON  : ウン",
+      "Vận",
+      "運"
+    ],
+    "source": {
+      "file": "9. Tổng hợp Kanji chương 9.pptx",
+      "slides": [
+        50,
+        51,
+        52
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "運びます",
+        "reading": "はこびます",
+        "meaning": "Vận chuyển, bê, vác",
+        "slide": 61
+      }
+    ]
+  },
+  {
+    "id": "ch09-12",
+    "chapter": 9,
+    "order": 12,
+    "kanji": "軽",
+    "hanViet": "KHINH",
+    "meaning": "nhẹ",
+    "kunyomi": "かる・い、かろ・やか",
+    "onyomi": "ケイ",
+    "mnemonicText": [
+      "XE 車 NHẸ 軽 nên dùng",
+      "TAY 又 nhấc được khỏi",
+      "mặt ĐẤT土"
+    ],
+    "introText": [
+      "Ý nghĩa: nhẹ",
+      "KUN: かる・い、かろ・やかON  : ケイ",
+      "Khinh",
+      "CÁCH NHỚ:",
+      "XE 車 NHẸ 軽 nên dùng",
+      "TAY 又 nhấc được khỏi",
+      "mặt ĐẤT土",
+      "Hựu",
+      "Thổ"
+    ],
+    "exampleText": [
+      "軽い",
+      "nhẹ",
+      "かる",
+      "Ý nghĩa: nhẹ",
+      "KUN: かる・い、かろ・やかON  : ケイ",
+      "Khinh",
+      "軽"
+    ],
+    "source": {
+      "file": "9. Tổng hợp Kanji chương 9.pptx",
+      "slides": [
+        53,
+        54,
+        55
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "軽い",
+        "reading": "かるい",
+        "meaning": "Nhẹ",
+        "slide": 62
+      }
+    ]
+  },
+  {
+    "id": "ch09-13",
+    "chapter": 9,
+    "order": 13,
+    "kanji": "重",
+    "hanViet": "TRỌNG",
+    "meaning": "nặng",
+    "kunyomi": "おも・い、かさ・ねる",
+    "onyomi": "ジュウ、チョウ",
+    "mnemonicText": [
+      "XE 車 gắn them 2 BÁNH",
+      "二 nữa nên càng",
+      "Nặng重 hơn"
+    ],
+    "introText": [
+      "Ý nghĩa: nặng",
+      "KUN: おも・い、かさ・ねるON  : ジュウ、チョウ",
+      "Trọng",
+      "CÁCH NHỚ:",
+      "XE 車 gắn them 2 BÁNH",
+      "二 nữa nên càng",
+      "Nặng重 hơn"
+    ],
+    "exampleText": [
+      "重い",
+      "nặng",
+      "おも",
+      "重",
+      "Ý nghĩa: nặng",
+      "KUN: おも・い、かさ・ねるON  : ジュウ、チョウ",
+      "Trọng"
+    ],
+    "source": {
+      "file": "9. Tổng hợp Kanji chương 9.pptx",
+      "slides": [
+        56,
+        57,
+        58
+      ]
+    },
+    "slideExamples": [
+      {
+        "word": "重い",
+        "reading": "おもい",
+        "meaning": "Nặng",
+        "slide": 63
+      }
+    ]
+  }
+]

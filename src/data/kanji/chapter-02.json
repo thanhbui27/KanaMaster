@@ -49,7 +49,27 @@
         4,
         5
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "花火",
+        "reading": "はなび",
+        "meaning": "Pháo hoa",
+        "slide": 13
+      },
+      {
+        "word": "火曜日",
+        "reading": "かようび",
+        "meaning": "Thứ Ba",
+        "slide": 14
+      },
+      {
+        "word": "火事",
+        "reading": "かじ",
+        "meaning": "Hỏa hoạn",
+        "slide": 14
+      }
+    ]
   },
   {
     "id": "ch02-02",
@@ -93,7 +113,15 @@
         7,
         8
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "いも畑",
+        "reading": "いもばたけ",
+        "meaning": "Ruộng khoai",
+        "slide": 13
+      }
+    ]
   },
   {
     "id": "ch02-03",
@@ -135,7 +163,15 @@
         10,
         11
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "秋の空",
+        "reading": "あきのそら",
+        "meaning": "Bầu trời mùa thu",
+        "slide": 14
+      }
+    ]
   },
   {
     "id": "ch02-04",
@@ -183,7 +219,27 @@
         18,
         19
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "水道",
+        "reading": "すいどう",
+        "meaning": "Nước máy",
+        "slide": 27
+      },
+      {
+        "word": "水曜日",
+        "reading": "すいようび",
+        "meaning": "Thứ Tư",
+        "slide": 29
+      },
+      {
+        "word": "水泳",
+        "reading": "すいえい",
+        "meaning": "Việc bơi lội",
+        "slide": 30
+      }
+    ]
   },
   {
     "id": "ch02-05",
@@ -223,7 +279,15 @@
         21,
         22
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "氷",
+        "reading": "こおり",
+        "meaning": "Băng, đá",
+        "slide": 28
+      }
+    ]
   },
   {
     "id": "ch02-06",
@@ -269,7 +333,21 @@
         24,
         25
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "水泳",
+        "reading": "すいえい",
+        "meaning": "Việc bơi lội",
+        "slide": 30
+      },
+      {
+        "word": "泳ぐ",
+        "reading": "およぐ",
+        "meaning": "Bơi",
+        "slide": 31
+      }
+    ]
   },
   {
     "id": "ch02-07",
@@ -309,7 +387,8 @@
         35,
         36
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch02-08",
@@ -367,7 +446,8 @@
         38,
         39
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch02-09",
@@ -407,7 +487,8 @@
         41,
         42
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch02-10",
@@ -448,6 +529,7 @@
         44,
         45
       ]
-    }
+    },
+    "slideExamples": []
   }
 ]

@@ -42,7 +42,15 @@
         4,
         5
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "土曜日",
+        "reading": "どようび",
+        "meaning": "Thứ Bảy",
+        "slide": 16
+      }
+    ]
   },
   {
     "id": "ch05-02",
@@ -100,7 +108,21 @@
         7,
         8
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "上着",
+        "reading": "うわぎ",
+        "meaning": "Áo khoác",
+        "slide": 16
+      },
+      {
+        "word": "上げます",
+        "reading": "あげます",
+        "meaning": "Nâng lên,",
+        "slide": 17
+      }
+    ]
   },
   {
     "id": "ch05-03",
@@ -160,7 +182,8 @@
         10,
         11
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch05-04",
@@ -206,7 +229,15 @@
         13,
         14
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "不便",
+        "reading": "ふべん",
+        "meaning": "Bất tiện",
+        "slide": 16
+      }
+    ]
   },
   {
     "id": "ch05-05",
@@ -250,7 +281,15 @@
         21,
         22
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "石",
+        "reading": "いし",
+        "meaning": "Hòn đá",
+        "slide": 33
+      }
+    ]
   },
   {
     "id": "ch05-06",
@@ -290,7 +329,15 @@
         24,
         25
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "右",
+        "reading": "みぎ",
+        "meaning": "Bên phải",
+        "slide": 34
+      }
+    ]
   },
   {
     "id": "ch05-07",
@@ -330,7 +377,15 @@
         27,
         28
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "左",
+        "reading": "ひだり",
+        "meaning": "Bên trái",
+        "slide": 35
+      }
+    ]
   },
   {
     "id": "ch05-08",
@@ -376,7 +431,21 @@
         30,
         31
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "友だち",
+        "reading": "ともだち",
+        "meaning": "Bạn bè",
+        "slide": 36
+      },
+      {
+        "word": "親友",
+        "reading": "しんゆう",
+        "meaning": "Bạn thân",
+        "slide": 37
+      }
+    ]
   },
   {
     "id": "ch05-09",
@@ -416,7 +485,8 @@
         41,
         42
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch05-10",
@@ -460,7 +530,8 @@
         44,
         45
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch05-11",
@@ -509,7 +580,8 @@
         47,
         48
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch05-12",
@@ -567,6 +639,7 @@
         50,
         51
       ]
-    }
+    },
+    "slideExamples": []
   }
 ]

@@ -48,7 +48,21 @@
         4,
         5
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "一つ",
+        "reading": "ひとつ",
+        "meaning": "Một cái",
+        "slide": 13
+      },
+      {
+        "word": "一万",
+        "reading": "いちまん",
+        "meaning": "1 vạn = 10,000",
+        "slide": 69
+      }
+    ]
   },
   {
     "id": "ch01-02",
@@ -99,7 +113,21 @@
         7,
         8
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "二人",
+        "reading": "ふたり",
+        "meaning": "Hai người",
+        "slide": 14
+      },
+      {
+        "word": "二日",
+        "reading": "ふつか",
+        "meaning": "Ngày mùng 2",
+        "slide": 17
+      }
+    ]
   },
   {
     "id": "ch01-03",
@@ -150,7 +178,21 @@
         10,
         11
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "三日",
+        "reading": "みっか",
+        "meaning": "Ngày mùng 3",
+        "slide": 15
+      },
+      {
+        "word": "三つ",
+        "reading": "みっつ",
+        "meaning": "Ba cái",
+        "slide": 16
+      }
+    ]
   },
   {
     "id": "ch01-04",
@@ -203,7 +245,15 @@
         20,
         21
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "四つ",
+        "reading": "よっつ",
+        "meaning": "4 cái",
+        "slide": 32
+      }
+    ]
   },
   {
     "id": "ch01-05",
@@ -254,7 +304,15 @@
         23,
         24
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "五つ",
+        "reading": "いつつ",
+        "meaning": "5 cái",
+        "slide": 33
+      }
+    ]
   },
   {
     "id": "ch01-06",
@@ -308,7 +366,21 @@
         26,
         27
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "六時",
+        "reading": "ろくじ",
+        "meaning": "6 giờ",
+        "slide": 34
+      },
+      {
+        "word": "六月",
+        "reading": "ろくがつ",
+        "meaning": "Tháng 6",
+        "slide": 36
+      }
+    ]
   },
   {
     "id": "ch01-07",
@@ -358,7 +430,15 @@
         29,
         30
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "七月",
+        "reading": "しちがつ",
+        "meaning": "Tháng Bảy",
+        "slide": 35
+      }
+    ]
   },
   {
     "id": "ch01-08",
@@ -412,7 +492,21 @@
         40,
         41
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "八つ",
+        "reading": "やっつ",
+        "meaning": "8 cái",
+        "slide": 49
+      },
+      {
+        "word": "八千",
+        "reading": "はっせん",
+        "meaning": "8000",
+        "slide": 68
+      }
+    ]
   },
   {
     "id": "ch01-09",
@@ -463,7 +557,15 @@
         43,
         44
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "九月",
+        "reading": "くがつ",
+        "meaning": "Tháng 9",
+        "slide": 50
+      }
+    ]
   },
   {
     "id": "ch01-10",
@@ -511,7 +613,15 @@
         46,
         47
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "十日",
+        "reading": "とおか",
+        "meaning": "Ngày mùng 10",
+        "slide": 51
+      }
+    ]
   },
   {
     "id": "ch01-11",
@@ -565,7 +675,15 @@
         55,
         56
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "百円",
+        "reading": "ひゃくえん",
+        "meaning": "100 yên",
+        "slide": 67
+      }
+    ]
   },
   {
     "id": "ch01-12",
@@ -616,7 +734,15 @@
         58,
         59
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "八千",
+        "reading": "はっせん",
+        "meaning": "8000",
+        "slide": 68
+      }
+    ]
   },
   {
     "id": "ch01-13",
@@ -659,7 +785,15 @@
         61,
         62
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "一万",
+        "reading": "いちまん",
+        "meaning": "1 vạn = 10,000",
+        "slide": 69
+      }
+    ]
   },
   {
     "id": "ch01-14",
@@ -706,6 +840,14 @@
         64,
         65
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "百円",
+        "reading": "ひゃくえん",
+        "meaning": "100 yên",
+        "slide": 67
+      }
+    ]
   }
 ]

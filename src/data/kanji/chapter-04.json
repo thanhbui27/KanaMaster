@@ -42,7 +42,21 @@
         4,
         5
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "木曜日",
+        "reading": "もくようび",
+        "meaning": "Thứ Năm",
+        "slide": 13
+      },
+      {
+        "word": "木",
+        "reading": "き",
+        "meaning": "Cây",
+        "slide": 15
+      }
+    ]
   },
   {
     "id": "ch04-02",
@@ -82,7 +96,21 @@
         7,
         8
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "森林",
+        "reading": "しんりん",
+        "meaning": "Vùng rừng rậm",
+        "slide": 14
+      },
+      {
+        "word": "林",
+        "reading": "はやし",
+        "meaning": "Rừng",
+        "slide": 16
+      }
+    ]
   },
   {
     "id": "ch04-03",
@@ -126,7 +154,15 @@
         10,
         11
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "森林",
+        "reading": "しんりん",
+        "meaning": "Vùng rừng rậm",
+        "slide": 14
+      }
+    ]
   },
   {
     "id": "ch04-04",
@@ -183,7 +219,8 @@
         21,
         22
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch04-05",
@@ -230,7 +267,8 @@
         24,
         25
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch04-06",
@@ -283,7 +321,8 @@
         27,
         28
       ]
-    }
+    },
+    "slideExamples": []
   },
   {
     "id": "ch04-07",
@@ -330,7 +369,27 @@
         34,
         35
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "社長",
+        "reading": "しゃちょう",
+        "meaning": "Giám đốc",
+        "slide": 41
+      },
+      {
+        "word": "長生き",
+        "reading": "ながいき",
+        "meaning": "Sống lâu",
+        "slide": 42
+      },
+      {
+        "word": "長さ",
+        "reading": "ながさ",
+        "meaning": "Độ dài",
+        "slide": 42
+      }
+    ]
   },
   {
     "id": "ch04-08",
@@ -377,6 +436,20 @@
         38,
         39
       ]
-    }
+    },
+    "slideExamples": [
+      {
+        "word": "髪の毛",
+        "reading": "かみのけ",
+        "meaning": "Sợi tóc",
+        "slide": 41
+      },
+      {
+        "word": "前髪",
+        "reading": "まえがみ",
+        "meaning": "Tóc mái",
+        "slide": 42
+      }
+    ]
   }
 ]
